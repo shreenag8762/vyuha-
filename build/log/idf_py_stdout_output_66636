@@ -1,0 +1,86 @@
+Command: /home/shreenag-ms/.espressif/python_env/idf6.1_py3.10_env/bin/python /home/shreenag-ms/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/shreenag-ms/esp/vyuha_drone/build/vyuha_drone.elf /home/shreenag-ms/esp/vyuha_drone/build/bootloader/bootloader.elf -m '/home/shreenag-ms/.espressif/python_env/idf6.1_py3.10_env/bin/python' '/home/shreenag-ms/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+[0;32mI (1498) IMU: Gyro bias: X=-1.132 Y=-0.751 Z=-1.844[0m
+[0;32mI (1498) IMU: IMU ready[0m
+[0;32mI (1499) MOTORS: Motors init OK[0m
+[0;32mI (1499) FSM: FSM init — IDLE[0m
+[0;32mI (1516) pp: pp rom version: e7ae62f[0m
+[0;32mI (1517) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (1519) wifi:wifi driver task: 3fced4ec, prio:23, stack:6656, core=0[0m
+[0;32mI (1528) wifi:wifi firmware version: 0f5722b[0m
+[0;32mI (1528) wifi:wifi certification version: v7.0[0m
+[0;32mI (1528) wifi:config NVS flash: enabled[0m
+[0;32mI (1531) wifi:config nano formatting: disabled[0m
+[0;32mI (1535) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (1540) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (1544) wifi:Init management short buffer num: 32[0m
+[0;32mI (1549) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1553) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (1557) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1561) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1565) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1570) wifi_init: rx ba win: 6[0m
+[0;32mI (1572) wifi_init: accept mbox: 6[0m
+[0;32mI (1575) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1578) wifi_init: udp mbox: 6[0m
+[0;32mI (1581) wifi_init: tcp mbox: 6[0m
+[0;32mI (1584) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1587) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1591) wifi_init: tcp mss: 1440[0m
+[0;32mI (1594) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1597) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1607) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (1650) wifi:mode : softAP (30:ed:a0:ac:71:d1)[0m
+[0;32mI (1654) wifi:Total power save buffer number: 16[0m
+[0;32mI (1655) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (1655) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (1658) WEB: WiFi AP started — SSID: vyuha-test  Pass: vyuha1234[0m
+[0;32mI (1658) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (1674) WEB: HTTP server started — open http://192.168.4.1[0m
+[0;32mI (1676) MAIN: All modules OK[0m
+[0;32mI (1679) main_task: Returned from app_main()[0m
+[0;32mI (1680) MAIN: STATE=IDLE    | R=  0.0 P=  0.0 | dR=  0.0 dP=  0.0 dY=  0.0 | THR=0[0m
+[0;32mI (1890) MAIN: STATE=IDLE    | R= -5.1 P= -2.1 | dR=  1.5 dP= -0.1 dY=  0.1 | THR=0[0m
+[0;32mI (2090) MAIN: STATE=IDLE    | R= -4.8 P= -2.0 | dR=  1.4 dP=  0.0 dY=  0.1 | THR=0[0m
+[0;32mI (2290) MAIN: STATE=IDLE    | R= -4.5 P= -2.0 | dR=  1.4 dP= -0.0 dY=  0.1 | THR=0[0m
+[0;32mI (2490) MAIN: STATE=IDLE    | R= -4.2 P= -2.0 | dR=  1.5 dP=  0.1 dY=  0.1 | THR=0[0m
+[0;32mI (2690) MAIN: STATE=IDLE    | R= -3.9 P= -2.0 | dR=  1.4 dP=  0.0 dY=  0.2 | THR=0[0m
+[0;32mI (2890) MAIN: STATE=IDLE    | R= -3.7 P= -1.9 | dR=  1.4 dP=  0.0 dY=  0.2 | THR=0[0m
+[0;32mI (3090) MAIN: STATE=IDLE    | R= -3.4 P= -1.9 | dR=  1.6 dP=  0.0 dY=  0.1 | THR=0[0m
+[0;32mI (3290) MAIN: STATE=IDLE    | R= -3.2 P= -1.9 | dR=  1.5 dP= -0.0 dY=  0.0 | THR=0[0m
+[0;32mI (3490) MAIN: STATE=IDLE    | R= -3.0 P= -1.9 | dR=  1.5 dP= -0.1 dY=  0.0 | THR=0[0m
+[0;32mI (3690) MAIN: STATE=IDLE    | R= -2.7 P= -1.8 | dR=  1.5 dP=  0.1 dY=  0.1 | THR=0[0m
+[0;32mI (3890) MAIN: STATE=IDLE    | R= -2.5 P= -1.8 | dR=  1.4 dP= -0.0 dY=  0.1 | THR=0[0m
+[0;32mI (4090) MAIN: STATE=IDLE    | R= -2.3 P= -1.8 | dR=  1.5 dP=  0.0 dY=  0.0 | THR=0[0m
+[0;32mI (4290) MAIN: STATE=IDLE    | R= -2.2 P= -1.8 | dR=  1.5 dP=  0.0 dY=  0.0 | THR=0[0m
+[0;32mI (4490) MAIN: STATE=IDLE    | R= -2.0 P= -1.8 | dR=  1.5 dP=  0.0 dY=  0.1 | THR=0[0m
+[0;32mI (4690) MAIN: STATE=IDLE    | R= -1.8 P= -1.7 | dR=  1.5 dP=  0.0 dY=  0.0 | THR=0[0m
+[0;32mI (4890) MAIN: STATE=IDLE    | R= -1.7 P= -1.7 | dR=  1.5 dP=  0.1 dY=  0.2 | THR=0[0m
+[0;32mI (5090) MAIN: STATE=IDLE    | R= -1.5 P= -1.7 | dR=  1.4 dP= -0.1 dY=  0.1 | THR=0[0m
+[0;32mI (5290) MAIN: STATE=IDLE    | R= -1.4 P= -1.7 | dR=  1.6 dP= -0.0 dY=  0.0 | THR=0[0m
+[0;32mI (5490) MAIN: STATE=IDLE    | R= -1.2 P= -1.7 | dR=  1.4 dP=  0.1 dY=  0.1 | THR=0[0m
+[0;32mI (5690) MAIN: STATE=IDLE    | R= -1.1 P= -1.7 | dR=  1.6 dP=  0.0 dY=  0.1 | THR=0[0m
+[0;32mI (5890) MAIN: STATE=IDLE    | R= -1.0 P= -1.7 | dR=  1.5 dP= -0.0 dY=  0.2 | THR=0[0m
+[0;32mI (6090) MAIN: STATE=IDLE    | R= -0.8 P= -1.7 | dR=  1.5 dP= -0.1 dY=  0.1 | THR=0[0m
+[0;32mI (6290) MAIN: STATE=IDLE    | R= -0.7 P= -1.7 | dR=  1.5 dP= -0.0 dY=  0.1 | THR=0[0m
+[0;32mI (6490) MAIN: STATE=IDLE    | R= -0.6 P= -1.7 | dR=  1.5 dP= -0.1 dY=  0.1 | THR=0[0m
+[0;32mI (6690) MAIN: STATE=IDLE    | R= -0.5 P= -1.6 | dR=  1.6 dP=  0.1 dY=  0.0 | THR=0[0m
+[0;32mI (6890) MAIN: STATE=IDLE    | R= -0.4 P= -1.6 | dR=  1.4 dP=  0.2 dY=  0.1 | THR=0[0m
+[0;32mI (7090) MAIN: STATE=IDLE    | R= -0.3 P= -1.6 | dR=  1.5 dP=  0.0 dY=  0.1 | THR=0[0m
+[0;32mI (7290) MAIN: STATE=IDLE    | R= -0.2 P= -1.6 | dR=  1.5 dP=  0.0 dY=  0.1 | THR=0[0m
+[0;32mI (7490) MAIN: STATE=IDLE    | R= -0.2 P= -1.6 | dR=  1.5 dP=  0.0 dY=  0.0 | THR=0[0m
+[0;32mI (7690) MAIN: STATE=IDLE    | R= -0.1 P= -1.6 | dR=  1.5 dP=  0.1 dY=  0.1 | THR=0[0m
+[0;32mI (7890) MAIN: STATE=IDLE    | R= -0.0 P= -1.6 | dR=  1.5 dP= -0.0 dY=  0.1 | THR=0[0m
+[0;32mI (8090) MAIN: STATE=IDLE    | R=  0.1 P= -1.6 | dR=  1.5 dP= -0.0 dY=  0.1 | THR=0[0m
+[0;32mI (8290) MAIN: STATE=IDLE    | R=  0.1 P= -1.6 | dR=  1.4 dP=  0.0 dY=  0.2 | THR=0[0m
+[0;32mI (8490) MAIN: STATE=IDLE    | R=  0.2 P= -1.6 | dR=  1.6 dP= -0.1 dY=  0.1 | THR=0[0m
+[0;32mI (8690) MAIN: STATE=IDLE    | R=  0.3 P= -1.6 | dR=  1.5 dP=  0.0 dY=  0.0 | THR=0[0m
+[0;32mI (8890) MAIN: STATE=IDLE    | R=  0.3 P= -1.5 | dR=  1.5 dP=  0.1 dY= -0.0 | THR=0[0m
+[0;32mI (9090) MAIN: STATE=IDLE    | R=  0.4 P= -1.5 | dR=  1.5 dP=  0.0 dY=  0.1 | THR=0[0m
+[0;32mI (9290) MAIN: STATE=IDLE    | R=  0.4 P= -1.5 | dR=  1.5 dP=  0.0 dY=  0.0 | THR=0[0m
+[0;32mI (9490) MAIN: STATE=IDLE    | R=  0.5 P= -1.5 | dR=  1.4 dP= -0.0 dY=  0.1 | THR=0[0m
+[0;32mI (9690) MAIN: STATE=IDLE    | R=  0.5 P= -1.5 | dR=  1.7 dP=  0.2 dY=  0.2 | THR=0[0m
+[0;32mI (9890) MAIN: STATE=IDLE    | R=  0.6 P= -1.5 | dR=  1.4 dP=  0.0 dY=  0.2 | THR=0[0m
+[0;32mI (10090) MAIN: STATE=IDLE    | R=  0.6 P= -1.5 | dR=  1.4 dP= -0.0 dY=  0.0 | THR=0[0m
+[0;32mI (10290) MAIN: STATE=IDLE    | R=  0.6 P= -1.5 | dR=  5.5 dP=  3.0 dY=-11.1 | THR=0[0m
+[0;32mI (10490) MAIN: STATE=IDLE    | R=  0.6 P= -1.4 | dR= -3.0 dP= -2.7 dY= -0.0 | THR=0[0m
+[0;32mI (10690) MAIN: STATE=IDLE    | R=  0.6 P= -1.6 | dR=  2.8 dP= -0.1 dY=  1.9 | THR=0[0m

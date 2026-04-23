@@ -1,0 +1,6 @@
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
+"-specs=/home/shreenag-ms/esp/vyuha_drone/build/specs/picolibc.specs"
+-fno-rtti

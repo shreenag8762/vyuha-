@@ -1,0 +1,23 @@
+Command: /home/shreenag-ms/.espressif/python_env/idf6.1_py3.10_env/bin/python /home/shreenag-ms/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/shreenag-ms/esp/vyuha_drone/build/vyuha_drone.elf /home/shreenag-ms/esp/vyuha_drone/build/bootloader/bootloader.elf -m '/home/shreenag-ms/.espressif/python_env/idf6.1_py3.10_env/bin/python' '/home/shreenag-ms/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+[0;32mI (878) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.7 dP= -0.9 dY= -1.8 | THR=0[0m
+[0;32mI (1078) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.6 dP= -1.0 dY= -2.0 | THR=0[0m
+[0;32mI (1278) MAIN: STATE=IDLE    | R=  1.6 P=  1.4 | dR=  0.7 dP= -1.0 dY= -2.0 | THR=0[0m
+[0;32mI (1478) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.6 dP= -1.0 dY= -1.8 | THR=0[0m
+[0;32mI (1678) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.8 dP= -1.3 dY= -2.0 | THR=0[0m
+[0;32mI (1878) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.7 dP= -1.2 dY= -2.0 | THR=0[0m
+[0;32mI (2078) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.8 dP= -1.1 dY= -1.9 | THR=0[0m
+[0;32mI (2278) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.6 dP= -0.9 dY= -1.9 | THR=0[0m
+[0;32mI (2478) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.8 dP= -1.5 dY= -1.8 | THR=0[0m
+[0;32mI (2678) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.9 dP= -1.1 dY= -2.0 | THR=0[0m
+[0;32mI (2878) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.8 dP= -1.1 dY= -1.9 | THR=0[0m
+[0;32mI (3078) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.8 dP= -1.0 dY= -2.0 | THR=0[0m
+[0;32mI (3278) MAIN: STATE=IDLE    | R=  1.4 P=  1.3 | dR=  0.8 dP= -1.2 dY= -1.9 | THR=0[0m
+[0;32mI (3478) MAIN: STATE=IDLE    | R=  1.4 P=  1.3 | dR=  0.7 dP= -1.3 dY= -1.9 | THR=0[0m
+[0;32mI (3678) MAIN: STATE=IDLE    | R=  1.5 P=  1.3 | dR=  0.9 dP= -1.1 dY= -1.9 | THR=0[0m
+[0;32mI (3878) MAIN: STATE=IDLE    | R=  1.5 P=  1.4 | dR=  0.7 dP= -1.0 dY= -2.0 | THR=0[0m
+[0;32mI (4078) MAIN: STATE=IDLE    | R=  0.8 P=  1.8 | dR=  9.4 dP= -8.2 dY=  4.6 | THR=0[0m
+[0;32mI (4278) MAIN: STATE=IDLE    | R=  9.6 P=  9.0 | dR=105.3 dP=-38.3 dY= -9.9 | THR=0[0m
+[0;32mI (4478) MAIN: STATE=IDLE    | R= 14.3 P= -4.0 | dR= 79.0 dP=-38.0 dY=-39.5 | THR=0[0m
+[0;32mI (4678) MAIN: STATE=IDLE    | R= 34.9 P=  2.8 | dR=-38.4 dP= 29.6 dY= 12.6 | THR=0[0m
+[0;32mI (4878) MAIN: STATE=IDLE    | R= 22.4 P=  1.4 | dR= -2.2 dP=-40.4 dY=-37.0 | THR=0[0m
+[0;32mI (5078) MAIN: STATE=IDLE    | R= 13.5 P= -5.2 | dR=  4.2 dP=-145.5 dY=-78.5 | THR=0[0m

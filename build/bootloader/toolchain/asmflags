@@ -1,0 +1,5 @@
+"-specs=/home/shreenag-ms/esp/vyuha_drone/build/bootloader/specs/picolibc.specs"
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero

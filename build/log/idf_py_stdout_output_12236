@@ -1,0 +1,53 @@
+Command: /home/shreenag-ms/.espressif/python_env/idf6.1_py3.10_env/bin/python /home/shreenag-ms/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/shreenag-ms/esp/vyuha_drone/build/vyuha_drone.elf /home/shreenag-ms/esp/vyuha_drone/build/bootloader/bootloader.elf -m '/home/shreenag-ms/.espressif/python_env/idf6.1_py3.10_env/bin/python' '/home/shreenag-ms/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+[0;32mI (1496) IMU: Gyro bias — roll=0.676 pitch=-1.024 yaw=3.259[0m
+[0;32mI (1496) IMU: Angle cal — warming up (3s), keep drone flat...[0m
+[0;32mI (7497) IMU: Angle cal — sampling (1s)...[0m
+[0;32mI (8497) IMU: Angle offsets set — roll=-4.50 pitch=-4.41[0m
+[0;32mI (8497) IMU: After offset: R=0.0 P=0.0 — ready to fly[0m
+[0;32mI (8497) MOTORS: Motors init OK — 25kHz 10-bit on GPIO 6 5 3 4[0m
+[0;32mI (8502) FSM: FSM init — IDLE[0m
+[0;32mI (8522) pp: pp rom version: e7ae62f[0m
+[0;32mI (8522) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (8524) wifi:wifi driver task: 3fced4ec, prio:23, stack:6656, core=0[0m
+[0;32mI (8533) wifi:wifi firmware version: 0f5722b[0m
+[0;32mI (8534) wifi:wifi certification version: v7.0[0m
+[0;32mI (8534) wifi:config NVS flash: enabled[0m
+[0;32mI (8536) wifi:config nano formatting: disabled[0m
+[0;32mI (8541) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (8546) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (8550) wifi:Init management short buffer num: 32[0m
+[0;32mI (8554) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (8558) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (8562) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (8567) wifi:Init static rx buffer num: 10[0m
+[0;32mI (8570) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (8575) wifi_init: rx ba win: 6[0m
+[0;32mI (8577) wifi_init: accept mbox: 6[0m
+[0;32mI (8580) wifi_init: tcpip mbox: 32[0m
+[0;32mI (8584) wifi_init: udp mbox: 6[0m
+[0;32mI (8586) wifi_init: tcp mbox: 6[0m
+[0;32mI (8589) wifi_init: tcp tx win: 5760[0m
+[0;32mI (8593) wifi_init: tcp rx win: 5760[0m
+[0;32mI (8596) wifi_init: tcp mss: 1440[0m
+[0;32mI (8599) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (8603) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (8612) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (8652) wifi:mode : softAP (30:ed:a0:ac:71:d1)[0m
+[0;32mI (8657) wifi:Total power save buffer number: 16[0m
+[0;32mI (8657) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (8658) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (8660) WEB: WiFi AP: vyuha-test / vyuha1234 → 192.168.4.1[0m
+[0;32mI (8661) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (8676) WEB: HTTP server ready → http://192.168.4.1[0m
+[0;32mI (8677) MAIN: All modules OK — starting tasks[0m
+[0;32mI (8682) main_task: Returned from app_main()[0m
+[0;32mI (8683) MAIN: IDLE    | R=  0.0 P=  0.0 | dR=  0.0 dP=  0.0 dY=  0.0 | THR=0[0m
+[0;32mI (8893) MAIN: IDLE    | R=  0.2 P=  0.3 | dR=  0.5 dP=  0.8 dY= -4.3 | THR=0[0m
+[0;32mI (9093) MAIN: IDLE    | R=  0.2 P=  0.5 | dR=  0.4 dP=  1.2 dY= -4.3 | THR=0[0m
+[0;32mI (9293) MAIN: IDLE    | R=  0.2 P=  0.6 | dR=  0.1 dP=  1.1 dY= -4.3 | THR=0[0m
+[0;32mI (9493) MAIN: IDLE    | R=  0.2 P=  0.9 | dR=  1.2 dP=  3.9 dY= -7.5 | THR=0[0m
+[0;32mI (9693) MAIN: IDLE    | R=  0.1 P=  1.0 | dR=  0.4 dP=  0.9 dY=-11.6 | THR=0[0m
+[0;32mI (9893) MAIN: IDLE    | R=  0.6 P=  1.8 | dR=  4.6 dP=  6.3 dY= -9.4 | THR=0[0m
+[0;32mI (10093) MAIN: IDLE    | R=  0.7 P=  2.2 | dR= -0.8 dP= -0.8 dY= -6.5 | THR=0[0m
+[0;32mI (10293) MAIN: IDLE    | R=  1.1 P=  1.4 | dR=  4.1 dP= -3.4 dY=-59.5 | THR=0[0m
+[0;32mI (10493) MAIN: IDLE    | R=  1.6 P=  2.3 | dR=  5.4 dP=  6.7 dY=-38.2 | THR=0[0m

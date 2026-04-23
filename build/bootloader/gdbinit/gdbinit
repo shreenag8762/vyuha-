@@ -1,0 +1,2 @@
+source /home/shreenag-ms/esp/vyuha_drone/build/bootloader/gdbinit/symbols
+source /home/shreenag-ms/esp/vyuha_drone/build/bootloader/gdbinit/connect

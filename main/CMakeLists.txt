@@ -1,0 +1,18 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "imu/imu.c"
+        "motors/motors.c"
+        "pid/pid.c"
+        "fsm/fsm.c"
+        "comms/comms.c"
+        "webserver/webserver.c"
+    INCLUDE_DIRS
+        "."
+        "imu"
+        "motors"
+        "pid"
+        "fsm"
+        "comms"
+        "webserver"
+)

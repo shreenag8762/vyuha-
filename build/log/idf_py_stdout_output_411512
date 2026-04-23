@@ -1,0 +1,1140 @@
+Command: /home/shreenag-ms/.espressif/python_env/idf6.1_py3.10_env/bin/python /home/shreenag-ms/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/shreenag-ms/esp/vyuha_drone/build/vyuha_drone.elf /home/shreenag-ms/esp/vyuha_drone/build/bootloader/bootloader.elf -m '/home/shreenag-ms/.espressif/python_env/idf6.1_py3.10_env/bin/python' '/home/shreenag-ms/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+[0;32mI (886) MAIN: STATE=IDLE    | R=  0.5 P=  0.1 | dR=  0.5 dP= -0.9 dY= -1.6 | THR=0[0m
+[0;32mI (1086) MAIN: STATE=IDLE    | R=  0.9 P=  0.0 | dR=  0.6 dP= -1.1 dY= -1.1 | THR=0[0m
+[0;32mI (1286) MAIN: STATE=IDLE    | R=  1.2 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.9 | THR=0[0m
+[0;32mI (1486) MAIN: STATE=IDLE    | R=  1.5 P=  0.0 | dR=  0.9 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (1686) MAIN: STATE=IDLE    | R=  1.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -1.1 | THR=0[0m
+[0;32mI (1886) MAIN: STATE=IDLE    | R=  1.9 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.9 | THR=0[0m
+[0;32mI (2086) MAIN: STATE=IDLE    | R=  2.0 P= -0.0 | dR=  0.8 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (2286) MAIN: STATE=IDLE    | R=  2.1 P= -0.0 | dR=  0.7 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (2486) MAIN: STATE=IDLE    | R=  2.3 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (2686) MAIN: STATE=IDLE    | R=  2.4 P= -0.0 | dR=  0.9 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (2886) MAIN: STATE=IDLE    | R=  2.4 P= -0.0 | dR=  0.9 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (3086) MAIN: STATE=IDLE    | R=  2.5 P= -0.0 | dR=  0.8 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (3286) MAIN: STATE=IDLE    | R=  2.5 P= -0.0 | dR=  0.8 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (3486) MAIN: STATE=IDLE    | R=  2.6 P= -0.0 | dR=  0.7 dP= -0.8 dY= -0.8 | THR=0[0m
+[0;32mI (3686) MAIN: STATE=IDLE    | R=  2.6 P=  0.0 | dR=  0.9 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (3886) MAIN: STATE=IDLE    | R=  2.6 P=  0.0 | dR=  0.9 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (4086) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.9 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (4286) MAIN: STATE=IDLE    | R=  2.7 P= -0.0 | dR=  0.8 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (4486) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (4686) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (4886) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (5086) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (5286) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.6 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (5486) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (5686) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (5886) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (6086) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (6286) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (6486) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (6687) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (6887) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (7087) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (7287) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.9 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (7487) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (7687) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.6 | THR=0[0m
+[0;32mI (7887) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (8087) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (8287) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (8487) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (8687) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.6 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (8887) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.9 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (9087) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (9287) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.9 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (9487) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (9687) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (9887) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (10087) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP=  0.2 dY= -1.0 | THR=0[0m
+[0;32mI (10287) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.5 dP= -1.1 dY= -0.9 | THR=0[0m
+[0;32mI (10487) MAIN: STATE=IDLE    | R=  2.7 P= -0.0 | dR=  0.8 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (10687) MAIN: STATE=IDLE    | R=  2.7 P= -0.0 | dR=  0.8 dP= -1.1 dY= -0.9 | THR=0[0m
+[0;32mI (10887) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.9 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (11087) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (11287) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (11487) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (11687) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (11887) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (12087) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.9 | THR=0[0m
+[0;32mI (12287) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (12487) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (12687) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.8 dY= -0.8 | THR=0[0m
+[0;32mI (12887) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (13087) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (13287) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (13487) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  1.0 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (13687) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (13887) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (14087) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (14287) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.5 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (14487) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (14687) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (14887) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (15087) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (15288) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.9 dP= -1.0 dY= -0.9 | THR=0[0m
+[0;32mI (15488) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (15688) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.2 dY= -0.6 | THR=0[0m
+[0;32mI (15888) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (16088) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (16288) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (16488) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  1.0 dP= -1.1 dY= -0.6 | THR=0[0m
+[0;32mI (16688) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.6 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (16888) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (17088) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (17288) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (17488) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.6 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (17688) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (17888) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (18088) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (18288) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (18488) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.9 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (18688) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.9 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (18888) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (19088) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.8 dY= -0.8 | THR=0[0m
+[0;32mI (19288) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.9 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (19489) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (19689) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.6 | THR=0[0m
+[0;32mI (19889) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (20089) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.8 dY= -0.7 | THR=0[0m
+[0;32mI (20289) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (20489) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (20689) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.3 dY= -0.7 | THR=0[0m
+[0;32mI (20889) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (21089) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.8 dY= -0.9 | THR=0[0m
+[0;32mI (21289) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (21489) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.8 dY= -0.9 | THR=0[0m
+[0;32mI (21689) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (21889) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.6 | THR=0[0m
+[0;32mI (22089) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.1 dY= -0.6 | THR=0[0m
+[0;32mI (22289) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.6 | THR=0[0m
+[0;32mI (22489) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (22689) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (22889) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (23089) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (23289) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (23489) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.9 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (23689) MAIN: STATE=IDLE    | R=  2.7 P= -0.0 | dR= 14.4 dP= -5.1 dY=  0.9 | THR=0[0m
+[0;32mI (23890) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  2.8 dP=  0.0 dY= -0.8 | THR=0[0m
+[0;32mI (24090) MAIN: STATE=IDLE    | R=  2.7 P= -0.1 | dR=  1.7 dP= -1.6 dY= -0.9 | THR=0[0m
+[0;32mI (24290) MAIN: STATE=IDLE    | R=  2.7 P= -0.0 | dR=  0.8 dP= -0.9 dY= -0.9 | THR=0[0m
+[0;32mI (24490) MAIN: STATE=IDLE    | R=  2.7 P= -0.0 | dR=  0.7 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (24690) MAIN: STATE=IDLE    | R=  2.7 P= -0.0 | dR=  0.8 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (24890) MAIN: STATE=IDLE    | R=  2.7 P= -0.0 | dR=  0.8 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (25090) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (25290) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.3 dY= -0.6 | THR=0[0m
+[0;32mI (25490) MAIN: STATE=IDLE    | R=  2.7 P= -0.0 | dR=  0.7 dP= -1.1 dY= -0.6 | THR=0[0m
+[0;32mI (25690) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (25890) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (26090) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.2 dY= -0.9 | THR=0[0m
+[0;32mI (26290) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.1 dY= -0.9 | THR=0[0m
+[0;32mI (26490) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -0.7 dY= -0.7 | THR=0[0m
+[0;32mI (26690) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.9 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (26890) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.7 dP= -0.8 dY= -0.6 | THR=0[0m
+[0;32mI (27090) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.8 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (27290) MAIN: STATE=IDLE    | R=  2.7 P=  0.0 | dR=  0.5 dP= -1.3 dY= -1.0 | THR=0[0m
+[0;32mI (27490) MAIN: STATE=IDLE    | R=  2.7 P= -0.0 | dR=  1.2 dP=  0.3 dY=  8.8 | THR=0[0m
+[0;32mI (27690) MAIN: STATE=IDLE    | R=  2.4 P=  0.2 | dR= -4.5 dP= 13.2 dY= 36.9 | THR=0[0m
+[0;32mI (27890) MAIN: STATE=IDLE    | R= -0.1 P= 12.4 | dR=  6.6 dP= 40.2 dY=-16.5 | THR=0[0m
+[0;32mI (28091) MAIN: STATE=IDLE    | R= -0.6 P= 15.9 | dR=  5.8 dP= 32.8 dY= -2.7 | THR=0[0m
+[0;32mI (28291) MAIN: STATE=IDLE    | R= -1.9 P= 20.6 | dR= -0.9 dP= 27.6 dY=-11.7 | THR=0[0m
+[0;32mI (28491) MAIN: STATE=IDLE    | R= -1.2 P= 25.7 | dR= 12.6 dP=  4.2 dY= -0.1 | THR=0[0m
+[0;32mI (28691) MAIN: STATE=IDLE    | R= -6.4 P= 19.0 | dR= 53.2 dP=-13.0 dY= 11.5 | THR=0[0m
+[0;32mI (28891) MAIN: STATE=IDLE    | R= -8.1 P= 22.8 | dR=-19.8 dP=  9.8 dY= -4.6 | THR=0[0m
+[0;32mI (29091) MAIN: STATE=IDLE    | R= -7.0 P= 23.5 | dR= 19.1 dP= -8.9 dY=  4.2 | THR=0[0m
+[0;32mI (29291) MAIN: STATE=IDLE    | R= -6.5 P= 22.5 | dR=  4.4 dP= -2.5 dY=  0.7 | THR=0[0m
+[0;32mI (29491) MAIN: STATE=IDLE    | R= -6.2 P= 22.0 | dR=  1.9 dP= -8.5 dY=  0.1 | THR=0[0m
+[0;32mI (29691) MAIN: STATE=IDLE    | R= -2.4 P= 14.1 | dR= 66.5 dP=-86.4 dY= 11.1 | THR=0[0m
+[0;32mI (29891) MAIN: STATE=IDLE    | R= -7.3 P=  3.6 | dR= 73.8 dP= 68.2 dY=-19.9 | THR=0[0m
+[0;32mI (30091) MAIN: STATE=IDLE    | R=  0.3 P= 13.1 | dR= 12.5 dP=  5.9 dY=-16.0 | THR=0[0m
+[0;32mI (30291) MAIN: STATE=IDLE    | R=  0.7 P= 12.1 | dR=  7.7 dP= -3.0 dY= -1.9 | THR=0[0m
+[0;32mI (30491) MAIN: STATE=IDLE    | R=  1.0 P= 12.1 | dR= -3.1 dP= -2.0 dY= -2.0 | THR=0[0m
+[0;32mI (30691) MAIN: STATE=IDLE    | R=  1.8 P= 14.0 | dR=  6.1 dP= 31.4 dY= -4.8 | THR=0[0m
+[0;32mI (30891) MAIN: STATE=IDLE    | R=  1.2 P= 17.6 | dR= -0.4 dP= -1.1 dY= -2.0 | THR=0[0m
+[0;32mI (31091) MAIN: STATE=IDLE    | R=  0.8 P= 17.4 | dR= -0.4 dP= -5.8 dY=  0.9 | THR=0[0m
+[0;32mI (31291) MAIN: STATE=IDLE    | R=  0.7 P= 17.3 | dR=  0.6 dP= -2.5 dY= -0.5 | THR=0[0m
+[0;32mI (31491) MAIN: STATE=IDLE    | R=  0.7 P= 17.3 | dR=  0.3 dP= -0.8 dY= -0.9 | THR=0[0m
+[0;32mI (31691) MAIN: STATE=IDLE    | R=  0.6 P= 17.3 | dR=  0.8 dP= -1.3 dY= -1.1 | THR=0[0m
+[0;32mI (31891) MAIN: STATE=IDLE    | R=  0.5 P= 17.2 | dR= -0.0 dP= -1.3 dY= -0.6 | THR=0[0m
+[0;32mI (32091) MAIN: STATE=IDLE    | R=  0.4 P= 17.2 | dR= -0.5 dP= -1.0 dY= -0.9 | THR=0[0m
+[0;32mI (32291) MAIN: STATE=IDLE    | R=  0.3 P= 17.1 | dR=  0.8 dP= -4.8 dY= -0.6 | THR=0[0m
+[0;32mI (32492) MAIN: STATE=IDLE    | R=  0.9 P= 16.2 | dR=  6.9 dP= -9.1 dY= -2.5 | THR=0[0m
+[0;32mI (32692) MAIN: STATE=IDLE    | R=  2.2 P= 10.8 | dR=  2.9 dP=-17.6 dY= -6.0 | THR=0[0m
+[0;32mI (32892) MAIN: STATE=IDLE    | R=  2.3 P=  9.0 | dR=  1.3 dP=-16.1 dY= -0.3 | THR=0[0m
+[0;32mI (33092) MAIN: STATE=IDLE    | R=  2.4 P=  7.5 | dR=  0.7 dP= -4.8 dY= -0.3 | THR=0[0m
+[0;32mI (33292) MAIN: STATE=IDLE    | R=  2.3 P=  7.0 | dR=  0.4 dP= -2.3 dY= -0.5 | THR=0[0m
+[0;32mI (33492) MAIN: STATE=IDLE    | R=  2.2 P=  6.7 | dR=  0.6 dP= -0.3 dY= -0.7 | THR=0[0m
+[0;32mI (33692) MAIN: STATE=IDLE    | R=  1.7 P=  3.6 | dR= -4.5 dP= -3.8 dY= -0.9 | THR=0[0m
+[0;32mI (33892) MAIN: STATE=IDLE    | R=  2.1 P=  2.7 | dR=  1.0 dP= -9.1 dY=  3.3 | THR=0[0m
+[0;32mI (34092) MAIN: STATE=IDLE    | R=  2.4 P=  0.7 | dR=  1.1 dP= -9.4 dY=  0.2 | THR=0[0m
+[0;32mI (34292) MAIN: STATE=IDLE    | R=  2.5 P=  0.6 | dR=  0.5 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (34492) MAIN: STATE=IDLE    | R=  2.5 P=  0.5 | dR=  0.8 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (34692) MAIN: STATE=IDLE    | R=  2.5 P=  0.4 | dR=  0.9 dP= -1.1 dY= -0.9 | THR=0[0m
+[0;32mI (34892) MAIN: STATE=IDLE    | R=  2.6 P=  0.4 | dR=  0.8 dP= -1.1 dY= -3.2 | THR=0[0m
+[0;32mI (35092) MAIN: STATE=IDLE    | R=  2.6 P=  0.4 | dR=  0.7 dP= -1.0 dY= -1.1 | THR=0[0m
+[0;32mI (35292) MAIN: STATE=IDLE    | R=  2.6 P=  0.3 | dR=  1.0 dP= -1.2 dY= -0.7 | THR=0[0m
+[0;32mI (35492) MAIN: STATE=IDLE    | R=  2.6 P=  0.3 | dR=  0.9 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (35692) MAIN: STATE=IDLE    | R=  2.5 P=  0.4 | dR= -0.3 dP= -2.2 dY= -0.9 | THR=0[0m
+[0;32mI (35892) MAIN: STATE=IDLE    | R=  2.5 P=  0.6 | dR=  0.1 dP=  6.6 dY=  1.1 | THR=0[0m
+[0;32mI (36092) MAIN: STATE=IDLE    | R=  2.4 P=  2.9 | dR=  0.4 dP=  8.1 dY= -0.1 | THR=0[0m
+[0;32mI (36292) MAIN: STATE=IDLE    | R=  2.4 P=  4.9 | dR=  1.3 dP=  7.3 dY=  0.4 | THR=0[0m
+[0;32mI (36492) MAIN: STATE=IDLE    | R=  2.3 P=  5.6 | dR=  1.1 dP=  5.3 dY=  0.9 | THR=0[0m
+[0;32mI (36692) MAIN: STATE=IDLE    | R=  2.2 P=  7.3 | dR= -0.3 dP= 12.2 dY=  1.9 | THR=0[0m
+[0;32mI (36892) MAIN: STATE=IDLE    | R=  2.1 P=  8.6 | dR=  0.8 dP=  3.6 dY=  1.1 | THR=0[0m
+[0;32mI (37092) MAIN: STATE=IDLE    | R=  2.0 P=  9.5 | dR=  0.5 dP=  0.2 dY= -0.3 | THR=0[0m
+[0;32mI (37292) MAIN: STATE=IDLE    | R=  1.7 P= 10.6 | dR= -4.0 dP= 13.8 dY=  2.5 | THR=0[0m
+[0;32mI (37492) MAIN: STATE=IDLE    | R=  1.8 P= 13.0 | dR=  1.1 dP=  8.1 dY=  1.0 | THR=0[0m
+[0;32mI (37692) MAIN: STATE=IDLE    | R=  1.7 P= 13.7 | dR= -1.5 dP=  3.0 dY= -0.1 | THR=0[0m
+[0;32mI (37892) MAIN: STATE=IDLE    | R=  1.5 P= 14.4 | dR=  2.4 dP=  5.3 dY= -0.8 | THR=0[0m
+[0;32mI (38092) MAIN: STATE=IDLE    | R=  1.6 P= 14.8 | dR= -0.5 dP= -0.0 dY= -0.0 | THR=0[0m
+[0;32mI (38292) MAIN: STATE=IDLE    | R=  1.7 P= 16.8 | dR=  2.3 dP=  9.1 dY=  2.3 | THR=0[0m
+[0;32mI (38492) MAIN: STATE=IDLE    | R=  1.5 P= 17.3 | dR= -3.1 dP=  2.3 dY=  0.8 | THR=0[0m
+[0;32mI (38692) MAIN: STATE=IDLE    | R=  1.2 P= 18.4 | dR= -0.5 dP=  2.7 dY= -2.9 | THR=0[0m
+[0;32mI (38892) MAIN: STATE=IDLE    | R=  0.3 P= 20.8 | dR= -7.5 dP= 11.9 dY= -2.0 | THR=0[0m
+[0;32mI (39092) MAIN: STATE=IDLE    | R=  0.7 P= 22.2 | dR=  3.5 dP=  1.7 dY=  1.2 | THR=0[0m
+[0;32mI (39292) MAIN: STATE=IDLE    | R=  1.6 P= 24.4 | dR=  7.1 dP= 20.0 dY=  4.1 | THR=0[0m
+[0;32mI (39492) MAIN: STATE=IDLE    | R=  3.5 P= 26.5 | dR=  2.7 dP=  0.4 dY= -0.4 | THR=0[0m
+[0;32mI (39692) MAIN: STATE=IDLE    | R=  3.1 P= 26.7 | dR= -2.8 dP= -4.2 dY= -1.8 | THR=0[0m
+[0;32mI (39892) MAIN: STATE=IDLE    | R=  2.8 P= 26.1 | dR= -2.6 dP= -3.7 dY= -2.8 | THR=0[0m
+[0;32mI (40092) MAIN: STATE=IDLE    | R=  2.8 P= 23.9 | dR=  0.9 dP=-12.5 dY= -2.0 | THR=0[0m
+[0;32mI (40292) MAIN: STATE=IDLE    | R=  2.8 P= 23.4 | dR=  0.2 dP=  0.5 dY=  1.1 | THR=0[0m
+[0;32mI (40492) MAIN: STATE=IDLE    | R=  2.7 P= 23.5 | dR=  0.4 dP=  3.6 dY=  0.6 | THR=0[0m
+[0;32mI (40692) MAIN: STATE=IDLE    | R=  2.6 P= 23.7 | dR=  0.6 dP=  0.4 dY= -0.5 | THR=0[0m
+[0;32mI (40892) MAIN: STATE=IDLE    | R=  2.6 P= 23.9 | dR=  0.0 dP= -1.9 dY= -0.3 | THR=0[0m
+[0;32mI (41093) MAIN: STATE=IDLE    | R=  2.6 P= 23.7 | dR=  1.1 dP= -3.7 dY= -1.4 | THR=0[0m
+[0;32mI (41293) MAIN: STATE=IDLE    | R=  2.6 P= 23.7 | dR=  0.7 dP=  5.3 dY=  1.4 | THR=0[0m
+[0;32mI (41493) MAIN: STATE=IDLE    | R=  2.6 P= 24.7 | dR=  0.1 dP= -2.9 dY= -0.8 | THR=0[0m
+[0;32mI (41693) MAIN: STATE=IDLE    | R=  2.5 P= 25.3 | dR=  0.5 dP=  0.8 dY= -0.7 | THR=0[0m
+[0;32mI (41893) MAIN: STATE=IDLE    | R=  2.5 P= 25.1 | dR=  1.1 dP= -4.8 dY= -1.8 | THR=0[0m
+[0;32mI (42093) MAIN: STATE=IDLE    | R=  2.6 P= 24.6 | dR=  1.5 dP=  0.4 dY= -0.8 | THR=0[0m
+[0;32mI (42293) MAIN: STATE=IDLE    | R=  2.5 P= 27.4 | dR=  4.1 dP= 43.0 dY=  0.8 | THR=0[0m
+[0;32mI (42493) MAIN: STATE=IDLE    | R=  3.3 P= 38.6 | dR=  0.7 dP= 38.1 dY=  4.7 | THR=0[0m
+[0;32mI (42693) MAIN: STATE=IDLE    | R=  3.8 P= 41.1 | dR=  2.7 dP= -3.4 dY=  3.2 | THR=0[0m
+[0;32mI (42893) MAIN: STATE=IDLE    | R=  4.1 P= 40.8 | dR=  2.4 dP=  0.3 dY=  2.5 | THR=0[0m
+[0;32mI (43093) MAIN: STATE=IDLE    | R=  4.9 P= 41.5 | dR= -3.0 dP= -5.5 dY= -2.3 | THR=0[0m
+[0;32mI (43293) MAIN: STATE=IDLE    | R=  5.2 P= 41.7 | dR= -1.2 dP=  3.2 dY= -0.2 | THR=0[0m
+[0;32mI (43493) MAIN: STATE=IDLE    | R=  5.3 P= 42.2 | dR=  0.2 dP=  1.0 dY= -0.5 | THR=0[0m
+[0;32mI (43693) MAIN: STATE=IDLE    | R=  4.2 P= 41.4 | dR= -4.3 dP= -0.6 dY=  0.4 | THR=0[0m
+[0;32mI (43893) MAIN: STATE=IDLE    | R=  4.5 P= 41.4 | dR=-12.3 dP=-27.1 dY= -9.2 | THR=0[0m
+[0;32mI (44093) MAIN: STATE=IDLE    | R=  3.2 P= 29.1 | dR= -9.0 dP=-107.9 dY=-10.7 | THR=0[0m
+[0;32mI (44293) MAIN: STATE=IDLE    | R=  4.2 P= 17.8 | dR= 10.7 dP= 58.8 dY=-30.4 | THR=0[0m
+[0;32mI (44493) MAIN: STATE=IDLE    | R= -8.9 P= 14.4 | dR=-84.5 dP=-35.6 dY= -2.2 | THR=0[0m
+[0;32mI (44694) MAIN: STATE=IDLE    | R=-17.0 P= 16.7 | dR= 36.3 dP=101.8 dY=  5.7 | THR=0[0m
+[0;32mI (44894) MAIN: STATE=IDLE    | R=-15.6 P= 35.2 | dR=-154.3 dP=-38.2 dY=-25.6 | THR=0[0m
+[0;32mI (45094) MAIN: STATE=IDLE    | R=-31.4 P= 33.1 | dR=-59.0 dP=-62.4 dY= 12.9 | THR=0[0m
+[0;32mI (45294) MAIN: STATE=IDLE    | R=-34.6 P= 39.5 | dR= 31.5 dP= 74.8 dY= 59.3 | THR=0[0m
+[0;32mI (45494) MAIN: STATE=IDLE    | R=-33.7 P= 36.9 | dR=-30.2 dP=-47.2 dY= 21.1 | THR=0[0m
+[0;32mI (45694) MAIN: STATE=IDLE    | R=-27.1 P= 38.4 | dR= 28.8 dP= 43.3 dY= 46.8 | THR=0[0m
+[0;32mI (45894) MAIN: STATE=IDLE    | R=-21.1 P= 43.5 | dR= 23.4 dP=-45.4 dY= 39.8 | THR=0[0m
+[0;32mI (46094) MAIN: STATE=IDLE    | R=-22.4 P= 12.2 | dR= 48.6 dP=-143.3 dY=-13.7 | THR=0[0m
+[0;32mI (46294) MAIN: STATE=IDLE    | R= -5.8 P= 13.2 | dR= 44.1 dP=-63.5 dY=  6.8 | THR=0[0m
+[0;32mI (46494) MAIN: STATE=IDLE    | R= -5.4 P= 10.5 | dR=-28.3 dP=-44.8 dY= 28.5 | THR=0[0m
+[0;32mI (46694) MAIN: STATE=IDLE    | R=-11.3 P=  1.1 | dR= 11.5 dP=-68.8 dY=  5.3 | THR=0[0m
+[0;32mI (46894) MAIN: STATE=IDLE    | R= -8.7 P= -2.2 | dR= 16.6 dP=  9.3 dY= -1.9 | THR=0[0m
+[0;32mI (47094) MAIN: STATE=IDLE    | R= -7.4 P=  1.0 | dR= -0.4 dP=  8.3 dY=  5.2 | THR=0[0m
+[0;32mI (47294) MAIN: STATE=IDLE    | R= -6.9 P=  2.1 | dR= 19.0 dP= 15.0 dY=  5.1 | THR=0[0m
+[0;32mI (47494) MAIN: STATE=IDLE    | R= -5.5 P=  3.3 | dR=  8.2 dP=  4.2 dY= -2.5 | THR=0[0m
+[0;32mI (47694) MAIN: STATE=IDLE    | R= -3.7 P=  3.7 | dR=  4.9 dP=  3.7 dY=  0.8 | THR=0[0m
+[0;32mI (47894) MAIN: STATE=IDLE    | R= -2.8 P=  4.2 | dR=  9.7 dP=  4.3 dY=  3.7 | THR=0[0m
+[0;32mI (48094) MAIN: STATE=IDLE    | R= -2.2 P=  4.7 | dR= -2.4 dP= -7.1 dY= -2.7 | THR=0[0m
+[0;32mI (48294) MAIN: STATE=IDLE    | R= -6.9 P= -6.7 | dR=-21.7 dP=-136.9 dY=-31.6 | THR=0[0m
+[0;32mI (48494) MAIN: STATE=IDLE    | R= -2.7 P=-31.4 | dR=-47.5 dP=-65.5 dY=-96.3 | THR=0[0m
+[0;32mI (48694) MAIN: STATE=IDLE    | R=  3.3 P=-31.8 | dR=  2.7 dP= -5.8 dY= -5.4 | THR=0[0m
+[0;32mI (48894) MAIN: STATE=IDLE    | R=  5.5 P=-33.8 | dR=-13.1 dP=  0.4 dY= -7.3 | THR=0[0m
+[0;32mI (49094) MAIN: STATE=IDLE    | R=  5.7 P=-34.5 | dR= -7.9 dP=  2.9 dY=  0.9 | THR=0[0m
+[0;32mI (49294) MAIN: STATE=IDLE    | R=  5.6 P=-35.1 | dR=  5.0 dP=  4.0 dY=  1.1 | THR=0[0m
+[0;32mI (49494) MAIN: STATE=IDLE    | R=  5.3 P=-34.8 | dR= -6.5 dP= -3.4 dY= -5.5 | THR=0[0m
+[0;32mI (49695) MAIN: STATE=IDLE    | R=  5.4 P=-34.7 | dR=  2.8 dP=  0.1 dY=  0.0 | THR=0[0m
+[0;32mI (49895) MAIN: STATE=IDLE    | R=  5.2 P=-34.6 | dR= -1.7 dP= -4.5 dY= -3.0 | THR=0[0m
+[0;32mI (50095) MAIN: STATE=IDLE    | R=  5.6 P=-34.1 | dR= -3.9 dP=  3.8 dY= -2.2 | THR=0[0m
+[0;32mI (50295) MAIN: STATE=IDLE    | R=  5.7 P=-34.1 | dR=  5.0 dP=  4.1 dY= -1.0 | THR=0[0m
+[0;32mI (50495) MAIN: STATE=IDLE    | R=  5.9 P=-34.3 | dR=  8.8 dP=  4.2 dY=  4.6 | THR=0[0m
+[0;32mI (50695) MAIN: STATE=IDLE    | R=  6.5 P=-33.3 | dR= -2.0 dP=  3.5 dY=  1.8 | THR=0[0m
+[0;32mI (50895) MAIN: STATE=IDLE    | R=  6.6 P=-33.1 | dR=  2.0 dP=  0.4 dY= -2.2 | THR=0[0m
+[0;32mI (51095) MAIN: STATE=IDLE    | R=  5.9 P=-34.9 | dR= -2.5 dP=-23.3 dY= -3.6 | THR=0[0m
+[0;32mI (51295) MAIN: STATE=IDLE    | R=  7.6 P=-38.6 | dR= 15.9 dP=-15.4 dY= 13.7 | THR=0[0m
+[0;32mI (51495) MAIN: STATE=IDLE    | R= 10.0 P=-40.0 | dR= -0.1 dP= -7.6 dY= -3.2 | THR=0[0m
+[0;32mI (51695) MAIN: STATE=IDLE    | R=  9.4 P=-36.5 | dR=-27.6 dP= 80.7 dY= 25.2 | THR=0[0m
+[0;32mI (51895) MAIN: STATE=IDLE    | R=  8.4 P=-19.3 | dR= -0.2 dP= 57.9 dY= 33.2 | THR=0[0m
+[0;32mI (52095) MAIN: STATE=IDLE    | R=  5.2 P= -8.9 | dR= 23.6 dP= 73.8 dY= 13.0 | THR=0[0m
+[0;32mI (52295) MAIN: STATE=IDLE    | R=  5.5 P= -0.9 | dR= 23.5 dP= 25.7 dY=  9.9 | THR=0[0m
+[0;32mI (52495) MAIN: STATE=IDLE    | R=  8.2 P=  2.8 | dR= 28.2 dP=  4.5 dY=  8.3 | THR=0[0m
+[0;32mI (52695) MAIN: STATE=IDLE    | R=  9.2 P= -3.7 | dR= -3.1 dP=-41.6 dY= 15.0 | THR=0[0m
+[0;32mI (52895) MAIN: STATE=IDLE    | R=  3.2 P=  3.6 | dR=-22.2 dP= 98.3 dY= 31.2 | THR=0[0m
+[0;32mI (53095) MAIN: STATE=IDLE    | R=  0.1 P=  2.9 | dR=-51.7 dP=-129.1 dY=-48.4 | THR=0[0m
+[0;32mI (53295) MAIN: STATE=IDLE    | R=  3.9 P=  2.2 | dR= -4.8 dP=-10.8 dY=  6.8 | THR=0[0m
+[0;32mI (53495) MAIN: STATE=IDLE    | R=  2.3 P=  3.1 | dR=  3.0 dP= -8.8 dY= -3.4 | THR=0[0m
+[0;32mI (53695) MAIN: STATE=IDLE    | R=  2.8 P=  3.1 | dR=  2.6 dP=  4.1 dY= -0.4 | THR=0[0m
+[0;32mI (53895) MAIN: STATE=IDLE    | R=  2.8 P=  3.5 | dR=  4.9 dP=  1.0 dY=  0.0 | THR=0[0m
+[0;32mI (54095) MAIN: STATE=IDLE    | R=  3.1 P=  3.5 | dR=  3.7 dP= -4.0 dY= -1.5 | THR=0[0m
+[0;32mI (54295) MAIN: STATE=IDLE    | R=  3.6 P=  3.1 | dR=  2.6 dP= -0.6 dY=  1.4 | THR=0[0m
+[0;32mI (54495) MAIN: STATE=IDLE    | R=  3.7 P=  2.8 | dR=  1.7 dP= -0.0 dY= -0.6 | THR=0[0m
+[0;32mI (54695) MAIN: STATE=IDLE    | R=  3.8 P=  2.9 | dR=  1.8 dP=  0.5 dY= -1.7 | THR=0[0m
+[0;32mI (54895) MAIN: STATE=IDLE    | R=  4.0 P=  2.9 | dR=  1.0 dP= -0.0 dY= -1.0 | THR=0[0m
+[0;32mI (55095) MAIN: STATE=IDLE    | R=  3.9 P=  3.2 | dR=  0.4 dP= -0.6 dY= -0.3 | THR=0[0m
+[0;32mI (55295) MAIN: STATE=IDLE    | R=  3.7 P=  3.4 | dR=  1.2 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (55495) MAIN: STATE=IDLE    | R=  3.5 P=  3.1 | dR= -2.8 dP= -6.2 dY= -0.4 | THR=0[0m
+[0;32mI (55695) MAIN: STATE=IDLE    | R=  2.5 P=  1.9 | dR= -6.5 dP=-10.5 dY= -2.0 | THR=0[0m
+[0;32mI (55895) MAIN: STATE=IDLE    | R=  1.4 P=  1.2 | dR= -3.6 dP= -2.0 dY= -1.5 | THR=0[0m
+[0;32mI (56095) MAIN: STATE=IDLE    | R= -0.9 P=  0.5 | dR= -8.3 dP=-10.4 dY= -2.0 | THR=0[0m
+[0;32mI (56295) MAIN: STATE=IDLE    | R= -1.5 P= -1.4 | dR=  2.8 dP=-16.0 dY= -3.5 | THR=0[0m
+[0;32mI (56495) MAIN: STATE=IDLE    | R= -0.7 P= -4.3 | dR=  4.2 dP= -3.7 dY= -1.2 | THR=0[0m
+[0;32mI (56695) MAIN: STATE=IDLE    | R= -0.6 P= -5.3 | dR=  2.2 dP=  0.8 dY= -0.8 | THR=0[0m
+[0;32mI (56895) MAIN: STATE=IDLE    | R= -0.7 P= -5.0 | dR=  0.6 dP= -2.3 dY= -1.0 | THR=0[0m
+[0;32mI (57095) MAIN: STATE=IDLE    | R= -0.3 P= -4.5 | dR=  4.0 dP=  1.5 dY= -0.1 | THR=0[0m
+[0;32mI (57295) MAIN: STATE=IDLE    | R= -0.0 P= -4.1 | dR=  1.7 dP=  0.2 dY= -0.6 | THR=0[0m
+[0;32mI (57495) MAIN: STATE=IDLE    | R=  0.1 P= -4.1 | dR= -0.4 dP= -0.9 dY= -1.3 | THR=0[0m
+[0;32mI (57695) MAIN: STATE=IDLE    | R=  0.0 P= -4.3 | dR=  0.9 dP= -1.2 dY=  1.9 | THR=0[0m
+[0;32mI (57895) MAIN: STATE=IDLE    | R=  0.0 P= -4.4 | dR=  0.9 dP= -0.7 dY= -1.0 | THR=0[0m
+[0;32mI (58095) MAIN: STATE=IDLE    | R=  0.1 P= -4.3 | dR=  2.1 dP= -0.5 dY= -0.3 | THR=0[0m
+[0;32mI (58296) MAIN: STATE=IDLE    | R=  0.1 P= -4.2 | dR=  0.7 dP=  0.4 dY= -1.1 | THR=0[0m
+[0;32mI (58496) MAIN: STATE=IDLE    | R=  0.0 P= -4.2 | dR=  0.4 dP= -0.5 dY= -0.5 | THR=0[0m
+[0;32mI (58696) MAIN: STATE=IDLE    | R=  0.1 P= -4.1 | dR=  1.6 dP= -0.9 dY= -1.2 | THR=0[0m
+[0;32mI (58896) MAIN: STATE=IDLE    | R=  0.2 P= -4.1 | dR=  2.0 dP= -1.7 dY=  0.2 | THR=0[0m
+[0;32mI (59096) MAIN: STATE=IDLE    | R=  0.2 P= -4.3 | dR=  0.8 dP= -0.5 dY= -1.2 | THR=0[0m
+[0;32mI (59296) MAIN: STATE=IDLE    | R=  0.2 P= -4.2 | dR=  0.1 dP= -1.1 dY= -2.2 | THR=0[0m
+[0;32mI (59496) MAIN: STATE=IDLE    | R=  0.1 P= -4.2 | dR=  0.3 dP= -0.9 dY= -1.0 | THR=0[0m
+[0;32mI (59696) MAIN: STATE=IDLE    | R=  0.2 P= -4.1 | dR=  0.7 dP= -0.1 dY=  0.1 | THR=0[0m
+[0;32mI (59896) MAIN: STATE=IDLE    | R=  0.1 P= -4.2 | dR= -0.7 dP= -1.9 dY= -1.7 | THR=0[0m
+[0;32mI (60096) MAIN: STATE=IDLE    | R=  0.1 P= -4.2 | dR= -0.8 dP= -2.4 dY= -0.1 | THR=0[0m
+[0;32mI (60296) MAIN: STATE=IDLE    | R=  0.1 P= -4.2 | dR=  1.2 dP=  0.2 dY= -1.1 | THR=0[0m
+[0;32mI (60496) MAIN: STATE=IDLE    | R=  0.1 P= -4.1 | dR=  0.6 dP= -0.1 dY= -2.2 | THR=0[0m
+[0;32mI (60696) MAIN: STATE=IDLE    | R=  0.1 P= -4.2 | dR=  1.5 dP= -1.2 dY= -0.9 | THR=0[0m
+[0;32mI (60896) MAIN: STATE=IDLE    | R=  0.2 P= -4.1 | dR=  0.6 dP= -1.3 dY= -0.8 | THR=0[0m
+[0;32mI (61096) MAIN: STATE=IDLE    | R=  0.2 P= -4.2 | dR=  1.4 dP= -1.5 dY= -1.5 | THR=0[0m
+[0;32mI (61296) MAIN: STATE=IDLE    | R=  0.2 P= -4.2 | dR=  1.4 dP= -0.1 dY=  0.2 | THR=0[0m
+[0;32mI (61496) MAIN: STATE=IDLE    | R=  0.2 P= -4.2 | dR=  0.4 dP= -0.2 dY= -0.9 | THR=0[0m
+[0;32mI (61696) MAIN: STATE=IDLE    | R= -0.1 P= -4.4 | dR=  1.2 dP= -1.8 dY= -0.7 | THR=0[0m
+[0;32mI (61896) MAIN: STATE=IDLE    | R=  0.1 P= -6.9 | dR= 29.5 dP= 41.2 dY= 45.1 | THR=0[0m
+[0;32mI (62096) MAIN: STATE=IDLE    | R= -1.4 P= -1.8 | dR=-41.2 dP=  5.1 dY= 21.1 | THR=0[0m
+[0;32mI (62296) MAIN: STATE=IDLE    | R= -5.1 P=  2.1 | dR= 24.5 dP=  9.1 dY= 52.4 | THR=0[0m
+[0;32mI (62497) MAIN: STATE=IDLE    | R= -3.7 P=  7.8 | dR= 27.2 dP= 42.6 dY= 52.5 | THR=0[0m
+[0;32mI (62697) MAIN: STATE=IDLE    | R=  3.0 P= -0.3 | dR=123.2 dP=-118.7 dY=-89.4 | THR=0[0m
+[0;32mI (62897) MAIN: STATE=IDLE    | R= 31.8 P=-17.9 | dR= 55.7 dP=-70.5 dY=-77.5 | THR=0[0m
+[0;32mI (63097) MAIN: STATE=IDLE    | R= 42.4 P=-22.3 | dR= 24.7 dP=-22.0 dY=-29.8 | THR=0[0m
+[0;32mI (63297) MAIN: STATE=IDLE    | R= 44.6 P=-21.7 | dR=-11.0 dP=-28.2 dY=  0.9 | THR=0[0m
+[0;32mI (63497) MAIN: STATE=IDLE    | R= 44.2 P=-21.2 | dR= -4.9 dP= -5.0 dY=  2.4 | THR=0[0m
+[0;32mI (63697) MAIN: STATE=IDLE    | R= 26.5 P=-13.7 | dR=-204.7 dP=-13.8 dY= 72.3 | THR=0[0m
+[0;32mI (63897) MAIN: STATE=IDLE    | R=  7.4 P= -7.2 | dR=-12.6 dP=103.0 dY= 86.7 | THR=0[0m
+[0;32mI (64097) MAIN: STATE=IDLE    | R= -3.3 P=  3.6 | dR= 62.1 dP= -4.0 dY= 41.5 | THR=0[0m
+[0;32mI (64297) MAIN: STATE=IDLE    | R= -3.7 P= -8.2 | dR=-224.7 dP=-10.5 dY=-138.5 | THR=0[0m
+[0;32mI (64497) MAIN: STATE=IDLE    | R=-23.9 P=  1.2 | dR=254.5 dP= 96.3 dY=  5.7 | THR=0[0m
+[0;32mI (64697) MAIN: STATE=IDLE    | R= -3.1 P= 11.2 | dR=117.2 dP= 59.6 dY= 30.5 | THR=0[0m
+[0;32mI (64897) MAIN: STATE=IDLE    | R=  5.2 P=  2.9 | dR=253.8 dP=-202.0 dY=-14.8 | THR=0[0m
+[0;32mI (65097) MAIN: STATE=IDLE    | R=  8.7 P=  0.6 | dR= -2.2 dP=  3.1 dY= -1.2 | THR=0[0m
+[0;32mI (65297) MAIN: STATE=IDLE    | R=  8.9 P=  0.3 | dR= -1.7 dP=  2.6 dY= -0.4 | THR=0[0m
+[0;32mI (65497) MAIN: STATE=IDLE    | R=  8.7 P=  0.4 | dR=  6.7 dP= -5.2 dY= -0.3 | THR=0[0m
+[0;32mI (65697) MAIN: STATE=IDLE    | R=  8.6 P=  0.4 | dR=  0.7 dP= -1.3 dY= -3.1 | THR=0[0m
+[0;32mI (65897) MAIN: STATE=IDLE    | R=  4.1 P=  0.5 | dR= -3.3 dP= -2.6 dY= -0.5 | THR=0[0m
+[0;32mI (66097) MAIN: STATE=IDLE    | R=  3.9 P=  0.4 | dR=  0.9 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (66297) MAIN: STATE=IDLE    | R=  3.6 P=  0.3 | dR=  0.7 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (66497) MAIN: STATE=IDLE    | R=  3.5 P=  0.2 | dR=  0.8 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (66697) MAIN: STATE=IDLE    | R=  3.3 P=  0.2 | dR=  0.6 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (66897) MAIN: STATE=IDLE    | R=  3.2 P=  0.1 | dR=  0.8 dP= -1.2 dY= -0.7 | THR=0[0m
+[0;32mI (67097) MAIN: STATE=IDLE    | R=  3.1 P=  0.1 | dR=  0.9 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (67297) MAIN: STATE=IDLE    | R=  3.0 P= -0.0 | dR=  1.1 dP= -0.8 dY= -0.4 | THR=0[0m
+[0;32mI (67497) MAIN: STATE=IDLE    | R=  2.9 P= -0.1 | dR=  0.7 dP= -2.0 dY=  2.1 | THR=0[0m
+[0;32mI (67697) MAIN: STATE=IDLE    | R=  2.8 P= -0.6 | dR=  0.3 dP= -1.3 dY= -0.6 | THR=0[0m
+[0;32mI (67897) MAIN: STATE=IDLE    | R=  2.7 P= -0.4 | dR= -2.1 dP=-10.3 dY= -5.3 | THR=0[0m
+[0;32mI (68097) MAIN: STATE=IDLE    | R=  2.6 P= -2.8 | dR=  0.5 dP=-10.9 dY=  0.2 | THR=0[0m
+[0;32mI (68297) MAIN: STATE=IDLE    | R=  2.3 P= -8.3 | dR= -0.9 dP=-33.9 dY= -0.3 | THR=0[0m
+[0;32mI (68497) MAIN: STATE=IDLE    | R=  2.2 P= -8.8 | dR=  0.5 dP=-13.3 dY= -0.2 | THR=0[0m
+[0;32mI (68697) MAIN: STATE=IDLE    | R=  2.2 P= -8.5 | dR=  1.0 dP=  7.5 dY= -1.0 | THR=0[0m
+[0;32mI (68897) MAIN: STATE=IDLE    | R=  2.2 P= -8.5 | dR=  0.7 dP= -3.7 dY= -0.8 | THR=0[0m
+[0;32mI (69097) MAIN: STATE=IDLE    | R=  2.1 P= -9.9 | dR=  1.0 dP=  0.8 dY= -0.9 | THR=0[0m
+[0;32mI (69297) MAIN: STATE=IDLE    | R=  2.1 P= -9.6 | dR=  0.5 dP= -7.1 dY= -0.9 | THR=0[0m
+[0;32mI (69497) MAIN: STATE=IDLE    | R=  2.1 P= -9.8 | dR=  0.7 dP=  0.6 dY= -0.9 | THR=0[0m
+[0;32mI (69697) MAIN: STATE=IDLE    | R=  2.1 P= -9.9 | dR=  0.6 dP= -2.8 dY= -1.1 | THR=0[0m
+[0;32mI (69897) MAIN: STATE=IDLE    | R=  2.0 P=-10.3 | dR=  1.2 dP= -2.2 dY= -0.6 | THR=0[0m
+[0;32mI (70097) MAIN: STATE=IDLE    | R=  2.0 P=-10.2 | dR=  0.9 dP= -6.6 dY= -0.3 | THR=0[0m
+[0;32mI (70297) MAIN: STATE=IDLE    | R=  2.0 P=-12.0 | dR=  0.3 dP=-42.6 dY=  1.9 | THR=0[0m
+[0;32mI (70497) MAIN: STATE=IDLE    | R=  1.9 P=-14.6 | dR=  0.6 dP= -1.8 dY= -0.7 | THR=0[0m
+[0;32mI (70697) MAIN: STATE=IDLE    | R=  1.9 P=-15.4 | dR=  0.6 dP= -3.4 dY= -0.7 | THR=0[0m
+[0;32mI (70897) MAIN: STATE=IDLE    | R=  1.8 P=-16.8 | dR=  0.8 dP=  2.4 dY= -0.9 | THR=0[0m
+[0;32mI (71097) MAIN: STATE=IDLE    | R=  1.8 P=-17.5 | dR=  0.7 dP= -0.1 dY= -0.9 | THR=0[0m
+[0;32mI (71297) MAIN: STATE=IDLE    | R=  1.7 P=-18.4 | dR=  0.2 dP= -5.5 dY= -1.0 | THR=0[0m
+[0;32mI (71497) MAIN: STATE=IDLE    | R=  1.7 P=-19.0 | dR=  0.8 dP=  1.2 dY= -1.0 | THR=0[0m
+[0;32mI (71697) MAIN: STATE=IDLE    | R=  1.7 P=-19.7 | dR=  1.0 dP=  0.6 dY= -0.8 | THR=0[0m
+[0;32mI (71897) MAIN: STATE=IDLE    | R=  1.6 P=-20.5 | dR=  0.7 dP= -8.0 dY= -0.6 | THR=0[0m
+[0;32mI (72097) MAIN: STATE=IDLE    | R=  1.6 P=-21.0 | dR=  0.8 dP= -6.1 dY= -0.5 | THR=0[0m
+[0;32mI (72297) MAIN: STATE=IDLE    | R=  1.6 P=-21.5 | dR=  0.2 dP= -3.6 dY= -1.2 | THR=0[0m
+[0;32mI (72497) MAIN: STATE=IDLE    | R=  1.6 P=-22.5 | dR=  0.7 dP=  2.9 dY= -0.9 | THR=0[0m
+[0;32mI (72697) MAIN: STATE=IDLE    | R=  1.6 P=-22.2 | dR=  0.9 dP=  0.6 dY= -0.6 | THR=0[0m
+[0;32mI (72897) MAIN: STATE=IDLE    | R=  1.6 P=-21.9 | dR=  0.7 dP= -0.3 dY= -0.8 | THR=0[0m
+[0;32mI (73097) MAIN: STATE=IDLE    | R=  1.6 P=-22.1 | dR=  0.6 dP= -4.2 dY= -0.9 | THR=0[0m
+[0;32mI (73297) MAIN: STATE=IDLE    | R=  1.6 P=-22.3 | dR=  0.6 dP= -2.1 dY= -1.0 | THR=0[0m
+[0;32mI (73497) MAIN: STATE=IDLE    | R=  1.6 P=-22.4 | dR=  0.8 dP= -1.5 dY= -0.8 | THR=0[0m
+[0;32mI (73697) MAIN: STATE=IDLE    | R=  1.6 P=-22.4 | dR=  0.6 dP= -4.5 dY= -1.0 | THR=0[0m
+[0;32mI (73897) MAIN: STATE=IDLE    | R=  1.4 P=-24.2 | dR= -0.5 dP=-20.4 dY= -2.0 | THR=0[0m
+[0;32mI (74097) MAIN: STATE=IDLE    | R=  1.2 P=-28.5 | dR=  0.7 dP= -8.5 dY= -0.6 | THR=0[0m
+[0;32mI (74297) MAIN: STATE=IDLE    | R=  1.3 P=-28.5 | dR=  0.8 dP= -7.2 dY= -0.7 | THR=0[0m
+[0;32mI (74497) MAIN: STATE=IDLE    | R=  1.3 P=-30.0 | dR=  0.8 dP= -6.2 dY= -0.8 | THR=0[0m
+[0;32mI (74697) MAIN: STATE=IDLE    | R=  1.3 P=-30.8 | dR=  0.5 dP= -4.2 dY= -1.0 | THR=0[0m
+[0;32mI (74897) MAIN: STATE=IDLE    | R=  1.3 P=-31.5 | dR=  0.5 dP= -4.1 dY= -1.0 | THR=0[0m
+[0;32mI (75097) MAIN: STATE=IDLE    | R=  1.2 P=-31.8 | dR=  0.6 dP=  2.0 dY= -1.1 | THR=0[0m
+[0;32mI (75297) MAIN: STATE=IDLE    | R=  1.2 P=-32.0 | dR=  0.4 dP= -2.3 dY= -1.0 | THR=0[0m
+[0;32mI (75497) MAIN: STATE=IDLE    | R=  1.2 P=-32.3 | dR=  0.6 dP= -0.8 dY= -0.8 | THR=0[0m
+[0;32mI (75697) MAIN: STATE=IDLE    | R=  1.3 P=-32.4 | dR=  0.9 dP= -3.5 dY= -0.8 | THR=0[0m
+[0;32mI (75897) MAIN: STATE=IDLE    | R=  1.3 P=-32.5 | dR=  1.1 dP= -0.7 dY= -0.8 | THR=0[0m
+[0;32mI (76097) MAIN: STATE=IDLE    | R=  1.3 P=-32.1 | dR=  1.2 dP=  6.7 dY= -0.6 | THR=0[0m
+[0;32mI (76297) MAIN: STATE=IDLE    | R=  1.8 P=-16.9 | dR=  4.7 dP=180.7 dY=-12.0 | THR=0[0m
+[0;32mI (76497) MAIN: STATE=IDLE    | R=  2.3 P= -1.8 | dR=  1.1 dP= -0.7 dY= -0.7 | THR=0[0m
+[0;32mI (76697) MAIN: STATE=IDLE    | R=  2.3 P= -1.5 | dR=  0.8 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (76897) MAIN: STATE=IDLE    | R=  2.4 P= -1.3 | dR=  0.6 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (77097) MAIN: STATE=IDLE    | R=  2.4 P= -1.1 | dR=  0.8 dP= -1.2 dY= -0.7 | THR=0[0m
+[0;32mI (77297) MAIN: STATE=IDLE    | R=  2.4 P= -0.9 | dR=  0.7 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (77497) MAIN: STATE=IDLE    | R=  2.4 P= -0.8 | dR=  0.8 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (77697) MAIN: STATE=IDLE    | R=  2.5 P= -0.7 | dR=  1.0 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (77897) MAIN: STATE=IDLE    | R=  2.5 P= -0.6 | dR=  0.9 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (78097) MAIN: STATE=IDLE    | R=  2.5 P= -0.5 | dR=  0.8 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (78297) MAIN: STATE=IDLE    | R=  2.5 P= -0.4 | dR=  0.8 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (78497) MAIN: STATE=IDLE    | R=  2.5 P= -0.4 | dR=  0.9 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (78697) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.7 dP= -0.8 dY= -0.8 | THR=0[0m
+[0;32mI (78897) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.8 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (79097) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.8 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (79297) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (79497) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (79698) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -1.0 dY= -0.6 | THR=0[0m
+[0;32mI (79898) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (80098) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -1.2 dY= -0.6 | THR=0[0m
+[0;32mI (80298) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.7 dP= -1.2 dY= -0.7 | THR=0[0m
+[0;32mI (80498) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.6 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (80698) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (80898) MAIN: STATE=IDLE    | R=  2.6 P= -0.2 | dR=  0.8 dP= -1.2 dY= -0.8 | THR=0[0m
+[0;32mI (81098) MAIN: STATE=IDLE    | R=  2.6 P= -0.2 | dR=  0.9 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (81298) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.7 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (81498) MAIN: STATE=IDLE    | R=  2.6 P= -0.1 | dR=  0.7 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (81698) MAIN: STATE=IDLE    | R=  2.6 P= -0.1 | dR=  0.8 dP= -1.0 dY= -0.6 | THR=0[0m
+[0;32mI (81898) MAIN: STATE=IDLE    | R=  2.5 P= -0.1 | dR=  0.7 dP= -0.8 dY= -0.6 | THR=0[0m
+[0;32mI (82098) MAIN: STATE=IDLE    | R=  2.6 P= -0.2 | dR=  0.8 dP= -1.1 dY= -0.5 | THR=0[0m
+[0;32mI (82298) MAIN: STATE=IDLE    | R=  2.6 P= -0.1 | dR=  0.6 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (82498) MAIN: STATE=IDLE    | R=  2.5 P= -0.1 | dR=  0.6 dP= -1.0 dY= -0.6 | THR=0[0m
+[0;32mI (82698) MAIN: STATE=IDLE    | R=  2.6 P= -0.2 | dR=  0.7 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (82898) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -0.8 dY= -0.8 | THR=0[0m
+[0;32mI (83098) MAIN: STATE=IDLE    | R=  2.6 P= -0.1 | dR=  0.7 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (83298) MAIN: STATE=IDLE    | R=  2.5 P= -0.1 | dR=  0.6 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (83498) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -1.0 dY= -0.9 | THR=0[0m
+[0;32mI (83698) MAIN: STATE=IDLE    | R=  2.6 P= -0.2 | dR=  0.7 dP= -0.7 dY= -0.4 | THR=0[0m
+[0;32mI (83898) MAIN: STATE=IDLE    | R=  2.5 P= -0.1 | dR=  0.7 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (84098) MAIN: STATE=IDLE    | R=  2.5 P= -0.1 | dR=  0.8 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (84298) MAIN: STATE=IDLE    | R=  2.5 P= -0.1 | dR=  0.6 dP= -0.9 dY= -0.5 | THR=0[0m
+[0;32mI (84498) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (84698) MAIN: STATE=IDLE    | R=  2.5 P= -0.1 | dR=  0.8 dP= -1.2 dY= -0.8 | THR=0[0m
+[0;32mI (84898) MAIN: STATE=IDLE    | R=  2.5 P= -0.1 | dR=  0.8 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (85098) MAIN: STATE=IDLE    | R=  2.5 P= -0.1 | dR=  0.7 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (85298) MAIN: STATE=IDLE    | R=  2.5 P= -0.1 | dR=  0.8 dP= -0.7 dY= -0.8 | THR=0[0m
+[0;32mI (85498) MAIN: STATE=IDLE    | R=  2.3 P= -0.4 | dR=  1.1 dP= -1.2 dY=-20.7 | THR=0[0m
+[0;32mI (85562) wifi:new:<1,1>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (85563) wifi:station: 5c:80:b6:ee:0c:ff join, AID=1, bgn, 40U[0m
+[0;32mI (85611) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (85698) MAIN: STATE=IDLE    | R=  2.4 P= -0.3 | dR=  0.7 dP= -1.3 dY= -1.0 | THR=0[0m
+[0;32mI (85866) wifi:<ba-add>idx:2 (ifx:1, 5c:80:b6:ee:0c:ff), tid:0, ssn:21, winSize:64[0m
+[0;32mI (85898) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.7 dP= -0.8 dY= -0.8 | THR=0[0m
+[0;32mI (86099) MAIN: STATE=IDLE    | R=  2.6 P= -0.4 | dR=  0.8 dP= -0.9 dY= -0.9 | THR=0[0m
+[0;32mI (86300) MAIN: STATE=IDLE    | R=  2.6 P= -0.4 | dR=  1.0 dP= -0.9 dY= -0.9 | THR=0[0m
+[0;32mI (86500) MAIN: STATE=IDLE    | R=  2.6 P= -0.4 | dR=  1.0 dP= -1.2 dY= -0.7 | THR=0[0m
+[0;32mI (86700) MAIN: STATE=IDLE    | R=  2.6 P= -0.3 | dR=  0.9 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (86900) MAIN: STATE=IDLE    | R=  2.6 P= -0.3 | dR=  0.8 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (87100) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.8 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (87300) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR= -0.0 dP= -2.0 dY= -0.5 | THR=0[0m
+[0;32mI (87502) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.8 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (87702) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.8 dP= -0.7 dY= -0.7 | THR=0[0m
+[0;32mI (87902) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.8 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (88102) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.8 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (88302) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.7 dP= -0.7 dY= -0.7 | THR=0[0m
+[0;32mI (88502) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.6 dP= -1.1 dY= -1.0 | THR=0[0m
+[0;32mI (88702) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -1.1 dY= -0.9 | THR=0[0m
+[0;32mI (88902) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.9 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (89102) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.7 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (89302) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -1.2 dY= -0.7 | THR=0[0m
+[0;32mI (89502) MAIN: STATE=IDLE    | R=  2.5 P= -0.3 | dR=  0.8 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (89702) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.7 dP= -0.8 dY= -0.8 | THR=0[0m
+[0;32mI (89902) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (90102) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -0.8 dY= -0.8 | THR=0[0m
+[0;32mI (90302) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (90502) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -0.8 dY= -0.8 | THR=0[0m
+[0;32mI (90702) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.7 dP= -1.0 dY= -1.0 | THR=0[0m
+[0;32mI (90902) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (91103) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.7 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (91303) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.7 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (91503) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (91703) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.6 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (91903) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.6 dP= -0.9 dY= -0.9 | THR=0[0m
+[0;32mI (92103) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.6 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (92303) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.6 dP= -1.0 dY= -0.9 | THR=0[0m
+[0;32mI (92503) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -0.8 dY= -0.7 | THR=0[0m
+[0;32mI (92703) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (92903) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (93104) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -0.9 dY= -1.0 | THR=0[0m
+[0;32mI (93304) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (93504) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  1.0 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (93704) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (93904) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  1.2 dP= -2.4 dY= -1.8 | THR=0[0m
+[0;32mI (94104) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -1.0 dY= -0.9 | THR=0[0m
+[0;32mI (94304) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (94504) MAIN: STATE=IDLE    | R=  2.4 P= -0.2 | dR=  1.8 dP= -0.4 dY= -0.4 | THR=0[0m
+[0;32mI (94704) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.6 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (94904) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -0.8 dY= -0.7 | THR=0[0m
+[0;32mI (95105) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (95305) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (95505) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -1.1 dY= -0.9 | THR=0[0m
+[0;32mI (95705) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  1.0 dP= -0.8 dY= -0.9 | THR=0[0m
+[0;32mI (95905) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.7 dP= -1.1 dY= -0.8 | THR=0[0m
+[0;32mI (96105) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  1.0 dP= -0.8 dY= -0.8 | THR=0[0m
+[0;32mI (96306) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (96506) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.9 dP= -0.8 dY= -0.5 | THR=0[0m
+[0;32mI (96706) MAIN: STATE=IDLE    | R=  2.6 P= -0.2 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (96906) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  0.8 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (97107) MAIN: STATE=IDLE    | R=  2.5 P= -0.2 | dR=  1.0 dP= -1.0 dY= -0.6 | THR=0[0m
+[0;32mI (97307) MAIN: STATE=IDLE    | R=  2.6 P= -0.2 | dR=  0.9 dP= -1.1 dY= -0.6 | THR=0[0m
+[0;32mI (97507) MAIN: STATE=IDLE    | R=  2.6 P= -0.2 | dR=  0.7 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (97657) MOTORS: Motors ARMED[0m
+[0;32mI (97657) FSM: IDLE → ARMED[0m
+[0;32mI (97707) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.9 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (97908) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  1.0 dP= -0.9 dY= -0.6 | THR=0[0m
+[0;32mI (98108) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.8 dP= -1.1 dY= -0.9 | THR=0[0m
+[0;32mI (98308) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.7 dP= -0.9 dY= -0.8 | THR=0[0m
+[0;32mI (98508) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.9 dP= -0.9 dY= -0.2 | THR=0[0m
+[0;32mI (98708) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.8 dP= -0.9 dY= -0.9 | THR=0[0m
+[0;32mI (98908) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.8 dP= -0.9 dY= -0.7 | THR=0[0m
+[0;32mI (99110) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.5 dP= -1.0 dY= -0.9 | THR=0[0m
+[0;32mI (99310) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.8 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (99510) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.9 dP= -1.1 dY= -0.7 | THR=0[0m
+[0;32mI (99710) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.7 dP= -1.0 dY= -0.8 | THR=0[0m
+[0;32mI (99911) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.9 dP= -1.0 dY= -0.7 | THR=0[0m
+[0;32mI (100113) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.7 dP= -0.9 dY= -0.7 | THR=10[0m
+[0;32mI (100313) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.9 dP= -0.8 dY= -0.8 | THR=20[0m
+[0;32mI (100513) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.8 dP= -0.9 dY= -0.7 | THR=30[0m
+[0;32mI (100713) MAIN: STATE=ARMED   | R=  2.7 P= -0.3 | dR=  1.0 dP= -0.9 dY= -0.6 | THR=60[0m
+[0;32mI (100916) MAIN: STATE=ARMED   | R=  2.7 P= -0.3 | dR=  0.6 dP= -1.1 dY= -0.6 | THR=80[0m
+[0;32mI (101117) MAIN: STATE=ARMED   | R=  2.7 P= -0.3 | dR=  0.9 dP= -1.0 dY= -0.8 | THR=90[0m
+[0;32mI (101207) PID: R=2.7 P=-0.3 | rSP=-7.97 pSP=1.04 | rOut=-0.2 pOut=-0.6 | THR=100[0m
+[0;32mI (101315) PID: R=2.7 P=-0.3 | rSP=-7.99 pSP=1.01 | rOut=0.1 pOut=1.2 | THR=100[0m
+[0;32mI (101317) MAIN: STATE=ARMED   | R=  2.7 P= -0.3 | dR=  0.6 dP= -3.0 dY= -1.5 | THR=100[0m
+[0;32mI (101423) PID: R=2.7 P=-0.3 | rSP=-7.99 pSP=0.97 | rOut=-0.2 pOut=2.2 | THR=100[0m
+[0;32mI (101520) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR=  0.7 dP= -4.8 dY= -2.3 | THR=120[0m
+[0;32mI (101539) PID: R=2.6 P=-0.3 | rSP=-7.91 pSP=0.94 | rOut=0.2 pOut=-2.1 | THR=120[0m
+[0;32mI (101656) PID: R=2.6 P=-0.3 | rSP=-7.92 pSP=0.90 | rOut=-0.5 pOut=0.1 | THR=140[0m
+[0;32mI (101726) MAIN: STATE=ARMED   | R=  2.6 P= -0.3 | dR= -5.3 dP=  0.4 dY=  0.8 | THR=160[0m
+[0;32mI (101781) PID: R=2.6 P=-0.3 | rSP=-7.83 pSP=0.79 | rOut=-10.2 pOut=2.7 | THR=160[0m
+[0;32mI (101920) PID: R=2.6 P=-0.1 | rSP=-7.76 pSP=0.35 | rOut=-0.2 pOut=-0.1 | THR=160[0m
+[0;32mI (101927) MAIN: STATE=ARMED   | R=  2.6 P= -0.1 | dR= -1.0 dP=  8.1 dY= -1.3 | THR=160[0m
+[0;32mI (102029) PID: R=2.7 P=-0.0 | rSP=-8.14 pSP=0.10 | rOut=-9.5 pOut=8.7 | THR=160[0m
+[0;32mI (102127) MAIN: STATE=ARMED   | R=  2.8 P= -0.1 | dR=  0.6 dP= -6.1 dY=  2.4 | THR=160[0m
+[0;32mI (102136) PID: R=2.8 P=-0.1 | rSP=-8.50 pSP=0.16 | rOut=-0.4 pOut=0.1 | THR=160[0m
+[0;32mI (102241) PID: R=3.0 P=0.1 | rSP=-8.94 pSP=-0.19 | rOut=-0.8 pOut=8.5 | THR=160[0m
+[0;32mI (102327) MAIN: STATE=ARMED   | R=  3.0 P=  0.0 | dR= -3.5 dP=  5.3 dY=  0.1 | THR=160[0m
+[0;32mI (102346) PID: R=3.0 P=0.0 | rSP=-9.12 pSP=-0.03 | rOut=-11.9 pOut=-7.5 | THR=160[0m
+[0;32mI (102457) PID: R=3.1 P=-0.0 | rSP=-9.32 pSP=0.06 | rOut=1.0 pOut=0.7 | THR=150[0m
+[0;32mI (102527) MAIN: STATE=ARMED   | R=  3.2 P= -0.1 | dR= -0.3 dP= 10.3 dY= -0.3 | THR=130[0m
+[0;32mI (102573) PID: R=3.2 P=0.0 | rSP=-9.57 pSP=-0.06 | rOut=-0.8 pOut=0.4 | THR=130[0m
+[0;32mI (102680) PID: R=3.3 P=0.0 | rSP=-9.99 pSP=-0.00 | rOut=-1.4 pOut=-2.3 | THR=130[0m
+[0;32mI (102727) MAIN: STATE=ARMED   | R=  3.4 P=  0.0 | dR= 12.8 dP=  0.0 dY= -3.3 | THR=130[0m
+[0;32mI (102787) PID: R=3.3 P=0.1 | rSP=-9.96 pSP=-0.38 | rOut=3.2 pOut=-1.4 | THR=130[0m
+[0;32mI (102894) PID: R=3.3 P=0.1 | rSP=-9.95 pSP=-0.40 | rOut=1.4 pOut=-13.2 | THR=130[0m
+[0;32mI (102927) MAIN: STATE=ARMED   | R=  3.3 P=  0.2 | dR= -9.3 dP=  4.3 dY= -1.1 | THR=130[0m
+[0;32mI (102999) PID: R=3.2 P=0.2 | rSP=-9.76 pSP=-0.59 | rOut=5.0 pOut=-0.3 | THR=130[0m
+[0;32mI (103108) PID: R=3.2 P=0.4 | rSP=-9.63 pSP=-1.27 | rOut=-0.4 pOut=0.1 | THR=130[0m
+[0;32mI (103127) MAIN: STATE=ARMED   | R=  3.2 P=  0.4 | dR= -1.1 dP=  6.3 dY= -2.7 | THR=130[0m
+[0;32mI (103215) PID: R=3.1 P=0.5 | rSP=-9.34 pSP=-1.37 | rOut=1.9 pOut=8.5 | THR=130[0m
+[0;32mI (103320) PID: R=3.2 P=0.5 | rSP=-9.58 pSP=-1.58 | rOut=3.9 pOut=-0.2 | THR=130[0m
+[0;32mI (103327) MAIN: STATE=ARMED   | R=  3.1 P=  0.6 | dR= -5.1 dP= -3.7 dY= -3.8 | THR=130[0m
+[0;32mI (103426) PID: R=3.2 P=0.6 | rSP=-9.56 pSP=-1.89 | rOut=6.8 pOut=-7.4 | THR=130[0m
+[0;32mI (103527) MAIN: STATE=ARMED   | R=  3.1 P=  0.6 | dR=  2.7 dP= -3.5 dY= -4.8 | THR=130[0m
+[0;32mI (103532) PID: R=3.1 P=0.7 | rSP=-9.30 pSP=-1.97 | rOut=-10.2 pOut=7.3 | THR=130[0m
+[0;32mI (103641) PID: R=3.1 P=0.7 | rSP=-9.35 pSP=-2.21 | rOut=-0.6 pOut=4.1 | THR=130[0m
+[0;32mI (103728) MAIN: STATE=ARMED   | R=  3.1 P=  0.9 | dR= -2.3 dP= -2.8 dY= -0.4 | THR=130[0m
+[0;32mI (103748) PID: R=3.1 P=0.9 | rSP=-9.38 pSP=-2.69 | rOut=-2.7 pOut=-1.8 | THR=130[0m
+[0;32mI (103857) PID: R=3.1 P=0.9 | rSP=-9.43 pSP=-2.74 | rOut=-3.1 pOut=7.6 | THR=130[0m
+[0;32mI (103928) MAIN: STATE=ARMED   | R=  3.1 P=  0.9 | dR= -8.2 dP=  6.6 dY= -0.6 | THR=130[0m
+[0;32mI (103964) PID: R=3.0 P=0.9 | rSP=-9.14 pSP=-2.74 | rOut=-5.6 pOut=-1.4 | THR=130[0m
+[0;32mI (104071) PID: R=3.0 P=0.9 | rSP=-9.21 pSP=-2.77 | rOut=-5.0 pOut=2.8 | THR=130[0m
+[0;32mI (104128) MAIN: STATE=ARMED   | R=  3.0 P=  0.9 | dR=  2.1 dP= -1.7 dY= -4.2 | THR=130[0m
+[0;32mI (104177) PID: R=2.9 P=1.0 | rSP=-8.85 pSP=-2.86 | rOut=11.2 pOut=-5.7 | THR=130[0m
+[0;32mI (104282) PID: R=3.0 P=0.9 | rSP=-9.04 pSP=-2.71 | rOut=-0.2 pOut=0.1 | THR=130[0m
+[0;32mI (104328) MAIN: STATE=ARMED   | R=  3.0 P=  0.9 | dR=  1.0 dP= -6.5 dY= -2.9 | THR=130[0m
+[0;32mI (104389) PID: R=3.0 P=1.0 | rSP=-8.98 pSP=-2.88 | rOut=-4.2 pOut=13.2 | THR=130[0m
+[0;32mI (104497) PID: R=3.0 P=1.0 | rSP=-9.02 pSP=-2.96 | rOut=-0.5 pOut=-0.1 | THR=130[0m
+[0;32mI (104528) MAIN: STATE=ARMED   | R=  2.9 P=  1.0 | dR=  2.2 dP=  1.1 dY=  2.5 | THR=130[0m
+[0;32mI (104608) PID: R=2.9 P=1.0 | rSP=-8.92 pSP=-2.95 | rOut=-2.4 pOut=-0.2 | THR=130[0m
+[0;32mI (104714) PID: R=2.9 P=1.1 | rSP=-8.87 pSP=-3.20 | rOut=-0.2 pOut=-0.0 | THR=130[0m
+[0;32mI (104728) MAIN: STATE=ARMED   | R=  2.9 P=  1.0 | dR= -0.3 dP= -3.3 dY= -3.2 | THR=130[0m
+[0;32mI (104819) PID: R=3.0 P=0.9 | rSP=-9.04 pSP=-2.68 | rOut=-2.0 pOut=-1.8 | THR=130[0m
+[0;32mI (104843) MOTORS: Motors DISARMED[0m
+[0;32mI (104844) FSM: ARMED → IDLE[0m
+[0;32mI (104928) MAIN: STATE=IDLE    | R=  3.0 P=  0.9 | dR=  1.8 dP=  0.7 dY=  0.6 | THR=130[0m
+[0;32mI (105128) MAIN: STATE=IDLE    | R=  2.9 P=  0.7 | dR=  0.7 dP=  0.3 dY=  2.6 | THR=130[0m
+[0;32mI (105328) MAIN: STATE=IDLE    | R=  2.9 P=  0.6 | dR= -0.4 dP= -1.8 dY= -1.3 | THR=130[0m
+[0;32mI (105528) MAIN: STATE=IDLE    | R=  2.9 P=  0.4 | dR=  0.8 dP= -1.0 dY= -0.5 | THR=130[0m
+[0;32mI (105728) MAIN: STATE=IDLE    | R=  2.8 P=  0.3 | dR=  0.8 dP= -0.8 dY= -0.5 | THR=130[0m
+[0;32mI (105928) MAIN: STATE=IDLE    | R=  2.8 P=  0.2 | dR=  0.4 dP= -0.8 dY= -0.6 | THR=130[0m
+[0;32mI (106128) MAIN: STATE=IDLE    | R=  3.8 P= -0.0 | dR= 11.3 dP= -1.1 dY= -4.5 | THR=130[0m
+[0;32mI (152481) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR= -2.1 dP=  3.2 dY= -4.1 | THR=390[0m
+[0;32mI (152681) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  2.1 dP=  0.2 dY= -1.5 | THR=390[0m
+[0;32mI (152881) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  0.8 dP=  0.6 dY= -1.5 | THR=390[0m
+[0;32mI (153081) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  3.9 dP= -2.4 dY= -1.2 | THR=390[0m
+[0;32mI (153281) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.2 dP= -0.7 dY= -1.2 | THR=390[0m
+[0;32mI (153481) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.5 dP= -0.3 dY= -1.4 | THR=390[0m
+[0;32mI (153681) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  0.8 dP=  0.1 dY= -1.3 | THR=390[0m
+[0;32mI (153881) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.2 dP=  0.1 dY= -1.6 | THR=390[0m
+[0;32mI (154081) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.0 dP=  0.3 dY= -1.6 | THR=390[0m
+[0;32mI (154281) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  0.9 dP=  0.5 dY= -1.4 | THR=390[0m
+[0;32mI (154481) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.0 dP=  0.3 dY= -1.6 | THR=390[0m
+[0;32mI (154681) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.1 dP=  0.0 dY= -1.4 | THR=390[0m
+[0;32mI (154881) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.1 dP=  0.3 dY= -1.5 | THR=390[0m
+[0;32mI (155081) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.2 dP= -0.0 dY= -1.5 | THR=390[0m
+[0;32mI (155281) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.0 dP=  0.4 dY= -1.3 | THR=390[0m
+[0;32mI (155481) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.1 dP=  0.4 dY= -1.6 | THR=390[0m
+[0;32mI (155681) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.1 dP=  0.3 dY= -1.5 | THR=390[0m
+[0;32mI (155881) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  0.2 dP=  1.1 dY= -1.4 | THR=390[0m
+[0;32mI (156081) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR= -0.0 dP=  0.6 dY= -1.7 | THR=390[0m
+[0;32mI (156281) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  0.8 dP=  0.3 dY= -1.4 | THR=390[0m
+[0;32mI (156481) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.3 dP=  0.1 dY= -1.5 | THR=390[0m
+[0;32mI (156681) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.1 dP= -0.8 dY= -1.5 | THR=390[0m
+[0;32mI (156881) MAIN: STATE=ESTOP   | R= -1.6 P=-56.9 | dR=  1.1 dP= -0.0 dY= -1.5 | THR=390[0m
+[0;32mI (157081) MAIN: STATE=ESTOP   | R= -1.6 P=-56.9 | dR=  0.7 dP=  0.4 dY= -1.4 | THR=390[0m
+[0;32mI (157281) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  0.8 dP=  0.7 dY= -1.6 | THR=390[0m
+[0;32mI (157481) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.2 dP=  0.4 dY= -1.6 | THR=390[0m
+[0;32mI (157681) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.2 dP=  0.0 dY= -1.6 | THR=390[0m
+[0;32mI (157881) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.1 dP=  0.6 dY= -1.6 | THR=390[0m
+[0;32mI (158081) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.0 dP=  0.4 dY= -1.5 | THR=390[0m
+[0;32mI (158281) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.1 dP= -0.0 dY= -1.6 | THR=390[0m
+[0;32mI (158481) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.0 dP=  0.3 dY= -1.5 | THR=390[0m
+[0;32mI (158681) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  1.1 dP=  0.4 dY= -1.6 | THR=390[0m
+[0;32mI (158881) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.0 dP=  0.2 dY= -1.7 | THR=390[0m
+[0;32mI (159081) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  0.9 dP=  0.4 dY= -1.5 | THR=390[0m
+[0;32mI (159281) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.3 dP= -0.1 dY= -1.7 | THR=390[0m
+[0;32mI (159481) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.0 dP=  0.3 dY= -1.5 | THR=390[0m
+[0;32mI (159681) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.1 dP=  0.2 dY= -1.5 | THR=390[0m
+[0;32mI (159882) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.1 dP=  0.2 dY= -1.5 | THR=390[0m
+[0;32mI (160082) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.1 dP=  0.3 dY= -1.6 | THR=390[0m
+[0;32mI (160282) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.1 dP=  0.0 dY= -1.7 | THR=390[0m
+[0;32mI (160482) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  0.9 dP=  0.3 dY= -1.6 | THR=390[0m
+[0;32mI (160682) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR=  0.9 dP=  0.5 dY= -1.6 | THR=390[0m
+[0;32mI (160882) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.3 dP= -0.1 dY= -1.5 | THR=390[0m
+[0;32mI (161082) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  0.9 dP=  0.5 dY= -1.6 | THR=390[0m
+[0;32mI (161282) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.2 dP=  0.3 dY= -1.5 | THR=390[0m
+[0;32mI (161482) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.2 dP=  0.2 dY= -1.6 | THR=390[0m
+[0;32mI (161682) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.1 dP=  0.1 dY= -1.6 | THR=390[0m
+[0;32mI (161882) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  0.8 dP=  0.2 dY= -2.1 | THR=390[0m
+[0;32mI (162082) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.1 dP=  0.2 dY= -1.6 | THR=390[0m
+[0;32mI (162282) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.2 dP= -0.1 dY= -1.5 | THR=390[0m
+[0;32mI (162482) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  1.0 dP=  0.2 dY= -1.5 | THR=390[0m
+[0;32mI (162682) MAIN: STATE=ESTOP   | R= -1.7 P=-57.0 | dR=  0.8 dP=  0.1 dY= -1.6 | THR=390[0m
+[0;32mI (162882) MAIN: STATE=ESTOP   | R= -1.8 P=-57.0 | dR=  1.0 dP=  0.2 dY= -1.5 | THR=390[0m
+[0;32mI (163082) MAIN: STATE=ESTOP   | R= -1.8 P=-57.0 | dR=  1.1 dP= -0.0 dY= -1.6 | THR=390[0m
+[0;32mI (163282) MAIN: STATE=ESTOP   | R= -1.8 P=-57.0 | dR=  1.0 dP=  0.1 dY= -1.6 | THR=390[0m
+[0;32mI (163482) MAIN: STATE=ESTOP   | R= -1.8 P=-57.0 | dR=  1.0 dP=  0.3 dY= -1.6 | THR=390[0m
+[0;32mI (163682) MAIN: STATE=ESTOP   | R= -1.8 P=-57.0 | dR=  1.1 dP=  0.2 dY= -1.6 | THR=390[0m
+[0;32mI (163882) MAIN: STATE=ESTOP   | R= -1.8 P=-57.0 | dR=  0.9 dP=  0.2 dY= -1.7 | THR=390[0m
+[0;32mI (164083) MAIN: STATE=ESTOP   | R= -1.8 P=-57.0 | dR=  1.0 dP=  0.1 dY= -1.7 | THR=390[0m
+[0;32mI (164283) MAIN: STATE=ESTOP   | R= -1.8 P=-57.1 | dR=  1.1 dP=  0.2 dY= -1.7 | THR=390[0m
+[0;32mI (164483) MAIN: STATE=ESTOP   | R= -1.8 P=-57.1 | dR=  1.0 dP=  0.2 dY= -1.5 | THR=390[0m
+[0;32mI (164683) MAIN: STATE=ESTOP   | R= -1.8 P=-57.1 | dR=  1.0 dP=  0.4 dY= -1.7 | THR=390[0m
+[0;32mI (164883) MAIN: STATE=ESTOP   | R= -1.8 P=-57.1 | dR=  0.9 dP=  0.1 dY= -1.6 | THR=390[0m
+[0;32mI (165083) MAIN: STATE=ESTOP   | R= -1.8 P=-57.1 | dR=  0.9 dP=  0.3 dY= -1.8 | THR=390[0m
+[0;32mI (165283) MAIN: STATE=ESTOP   | R= -1.9 P=-57.0 | dR=  1.2 dP=  0.9 dY= -1.9 | THR=390[0m
+[0;32mI (165483) MAIN: STATE=ESTOP   | R= -1.8 P=-57.1 | dR=  0.8 dP=  1.0 dY= -2.1 | THR=390[0m
+[0;32mI (165683) MAIN: STATE=ESTOP   | R= -2.0 P=-56.9 | dR= -2.6 dP=  3.7 dY= -1.8 | THR=390[0m
+[0;32mI (165883) MAIN: STATE=ESTOP   | R= -2.0 P=-57.0 | dR=  1.0 dP=  0.1 dY= -1.8 | THR=390[0m
+[0;32mI (166083) MAIN: STATE=ESTOP   | R= -2.0 P=-57.0 | dR= -0.6 dP=  1.8 dY= -1.7 | THR=390[0m
+[0;32mI (166283) MAIN: STATE=ESTOP   | R= -2.1 P=-56.9 | dR= -1.1 dP=  2.0 dY= -1.7 | THR=390[0m
+[0;32mI (166483) MAIN: STATE=ESTOP   | R= -2.1 P=-56.9 | dR=  8.5 dP= -7.1 dY= -1.5 | THR=390[0m
+[0;32mI (166683) MAIN: STATE=ESTOP   | R= -1.9 P=-57.1 | dR=  1.1 dP= -0.2 dY= -1.7 | THR=390[0m
+[0;32mI (166883) MAIN: STATE=ESTOP   | R= -2.1 P=-57.0 | dR= -6.0 dP=  7.1 dY= -1.8 | THR=390[0m
+[0;32mI (167083) MAIN: STATE=ESTOP   | R= -2.2 P=-56.9 | dR=  0.7 dP=  0.4 dY= -1.4 | THR=390[0m
+[0;32mI (167283) MAIN: STATE=ESTOP   | R= -2.1 P=-57.0 | dR=  0.7 dP=  0.5 dY= -2.0 | THR=390[0m
+[0;32mI (167483) MAIN: STATE=ESTOP   | R= -2.1 P=-57.0 | dR=  0.3 dP=  0.7 dY= -1.7 | THR=390[0m
+[0;32mI (167683) MAIN: STATE=ESTOP   | R= -2.2 P=-57.0 | dR=  0.2 dP=  1.1 dY= -1.7 | THR=390[0m
+[0;32mI (167883) MAIN: STATE=ESTOP   | R= -2.3 P=-56.9 | dR= -2.2 dP=  2.9 dY= -1.8 | THR=390[0m
+[0;32mI (168083) MAIN: STATE=ESTOP   | R= -2.3 P=-56.9 | dR=  1.5 dP= -0.3 dY= -1.7 | THR=390[0m
+[0;32mI (168283) MAIN: STATE=ESTOP   | R= -2.2 P=-57.0 | dR=  0.1 dP=  1.1 dY= -1.7 | THR=390[0m
+[0;32mI (168484) MAIN: STATE=ESTOP   | R= -2.2 P=-57.0 | dR= -0.9 dP=  2.4 dY= -1.8 | THR=390[0m
+[0;32mI (168684) MAIN: STATE=ESTOP   | R= -2.2 P=-57.0 | dR=  7.4 dP= -6.2 dY= -1.7 | THR=390[0m
+[0;32mI (168884) MAIN: STATE=ESTOP   | R= -2.0 P=-57.2 | dR=  5.2 dP= -3.3 dY= -1.7 | THR=390[0m
+[0;32mI (169084) MAIN: STATE=ESTOP   | R= -2.0 P=-57.2 | dR=  0.7 dP=  0.3 dY= -1.8 | THR=390[0m
+[0;32mI (169284) MAIN: STATE=ESTOP   | R= -2.2 P=-57.0 | dR= -5.8 dP=  6.6 dY= -2.0 | THR=390[0m
+[0;32mI (169484) MAIN: STATE=ESTOP   | R= -2.4 P=-56.9 | dR=  2.8 dP= -2.1 dY= -1.5 | THR=390[0m
+[0;32mI (169684) MAIN: STATE=ESTOP   | R= -2.1 P=-57.1 | dR=  7.0 dP= -6.2 dY= -1.6 | THR=390[0m
+[0;32mI (169884) MAIN: STATE=ESTOP   | R= -2.0 P=-57.2 | dR= -0.9 dP=  1.7 dY= -1.7 | THR=390[0m
+[0;32mI (170084) MAIN: STATE=ESTOP   | R= -2.2 P=-57.0 | dR= -4.0 dP=  4.8 dY= -1.8 | THR=390[0m
+[0;32mI (170284) MAIN: STATE=ESTOP   | R= -2.3 P=-56.9 | dR=  3.0 dP= -2.0 dY= -1.7 | THR=390[0m
+[0;32mI (170484) MAIN: STATE=ESTOP   | R= -2.1 P=-57.1 | dR=  5.8 dP= -4.8 dY= -1.7 | THR=390[0m
+[0;32mI (170684) MAIN: STATE=ESTOP   | R= -2.0 P=-57.2 | dR= -0.6 dP=  1.4 dY= -1.7 | THR=390[0m
+[0;32mI (170886) MAIN: STATE=ESTOP   | R= -2.2 P=-57.0 | dR= -1.9 dP=  3.0 dY= -1.6 | THR=390[0m
+[0;32mI (171086) MAIN: STATE=ESTOP   | R= -2.2 P=-57.0 | dR=  3.2 dP= -2.1 dY= -1.6 | THR=390[0m
+[0;32mI (171286) MAIN: STATE=ESTOP   | R= -2.1 P=-57.1 | dR=  3.1 dP= -2.1 dY= -1.7 | THR=390[0m
+[0;32mI (171486) MAIN: STATE=ESTOP   | R= -2.2 P=-57.1 | dR= -0.9 dP=  1.9 dY= -1.8 | THR=390[0m
+[0;32mI (171686) MAIN: STATE=ESTOP   | R= -2.2 P=-57.1 | dR=  0.1 dP=  0.7 dY= -1.7 | THR=390[0m
+[0;32mI (171886) MAIN: STATE=ESTOP   | R= -2.2 P=-57.1 | dR=  2.7 dP= -1.7 dY= -1.6 | THR=390[0m
+[0;32mI (172086) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR=  1.3 dP= -0.2 dY= -1.8 | THR=390[0m
+[0;32mI (172286) MAIN: STATE=ESTOP   | R= -2.2 P=-57.1 | dR= -0.2 dP=  1.3 dY= -1.6 | THR=390[0m
+[0;32mI (172486) MAIN: STATE=ESTOP   | R= -2.3 P=-57.1 | dR=  1.0 dP= -0.0 dY= -1.7 | THR=390[0m
+[0;32mI (172687) MAIN: STATE=ESTOP   | R= -2.2 P=-57.1 | dR=  1.4 dP= -0.6 dY= -1.4 | THR=390[0m
+[0;32mI (172888) MAIN: STATE=ESTOP   | R= -1.9 P=-58.2 | dR=  2.2 dP=  5.5 dY=-20.0 | THR=390[0m
+[0;32mI (173088) MAIN: STATE=ESTOP   | R= -1.9 P=-57.2 | dR= -0.3 dP=  2.7 dY=  3.7 | THR=390[0m
+[0;32mI (173288) MAIN: STATE=ESTOP   | R= -2.4 P=-56.8 | dR=  6.4 dP= -4.1 dY= -0.6 | THR=390[0m
+[0;32mI (173488) MAIN: STATE=ESTOP   | R= -2.0 P=-57.2 | dR=  3.7 dP= -2.8 dY= -1.7 | THR=390[0m
+[0;32mI (173688) MAIN: STATE=ESTOP   | R= -4.1 P=-57.2 | dR=-40.9 dP=-19.4 dY=-13.7 | THR=390[0m
+[0;32mI (173888) MAIN: STATE=ESTOP   | R= -2.5 P=-58.3 | dR= 12.4 dP= 43.3 dY= -4.9 | THR=390[0m
+[0;32mI (174088) MAIN: STATE=ESTOP   | R= -2.2 P=-57.1 | dR=  3.8 dP= -4.7 dY=  8.9 | THR=390[0m
+[0;32mI (174288) MAIN: STATE=ESTOP   | R= -2.3 P=-57.1 | dR= -2.7 dP=  3.1 dY= -1.8 | THR=390[0m
+[0;32mI (174488) MAIN: STATE=ESTOP   | R= -2.3 P=-57.1 | dR=  2.9 dP= -1.7 dY= -1.6 | THR=390[0m
+[0;32mI (174688) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR=  1.7 dP= -0.5 dY= -1.8 | THR=390[0m
+[0;32mI (174888) MAIN: STATE=ESTOP   | R= -2.4 P=-57.3 | dR=  2.6 dP= -5.7 dY=  0.1 | THR=390[0m
+[0;32mI (175088) MAIN: STATE=ESTOP   | R= -2.5 P=-57.2 | dR=  7.8 dP= -6.9 dY= -4.4 | THR=390[0m
+[0;32mI (175288) MAIN: STATE=ESTOP   | R= -2.3 P=-57.0 | dR= -4.3 dP=  4.5 dY= -2.1 | THR=390[0m
+[0;32mI (175488) MAIN: STATE=ESTOP   | R= -2.1 P=-57.3 | dR= -0.4 dP=  1.4 dY= -1.9 | THR=390[0m
+[0;32mI (175688) MAIN: STATE=ESTOP   | R= -1.9 P=-56.8 | dR=  2.8 dP=  2.5 dY= -4.3 | THR=390[0m
+[0;32mI (175888) MAIN: STATE=ESTOP   | R= -1.8 P=-57.0 | dR=  0.8 dP= -4.7 dY=-16.5 | THR=390[0m
+[0;32mI (176088) MAIN: STATE=ESTOP   | R= -2.1 P=-57.2 | dR=  7.6 dP=-13.2 dY= -1.5 | THR=390[0m
+[0;32mI (176288) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR= -4.6 dP=  5.9 dY= -2.0 | THR=390[0m
+[0;32mI (176488) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR=  5.3 dP= -4.4 dY= -1.7 | THR=390[0m
+[0;32mI (176688) MAIN: STATE=ESTOP   | R= -2.0 P=-57.3 | dR=  1.6 dP= -0.6 dY= -1.7 | THR=390[0m
+[0;32mI (176888) MAIN: STATE=ESTOP   | R= -2.1 P=-57.2 | dR= -2.7 dP=  3.2 dY= -1.7 | THR=390[0m
+[0;32mI (177088) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR=  0.9 dP=  0.0 dY= -1.7 | THR=390[0m
+[0;32mI (177288) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR=  2.8 dP= -1.6 dY= -1.9 | THR=390[0m
+[0;32mI (177488) MAIN: STATE=ESTOP   | R= -2.1 P=-57.3 | dR= -0.1 dP=  1.0 dY= -1.9 | THR=390[0m
+[0;32mI (177688) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR= -0.3 dP=  1.1 dY= -1.9 | THR=390[0m
+[0;32mI (177888) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR=  1.6 dP= -0.7 dY= -1.8 | THR=390[0m
+[0;32mI (178088) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR=  1.7 dP= -1.0 dY= -1.7 | THR=390[0m
+[0;32mI (178288) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR=  0.9 dP= -0.0 dY= -1.8 | THR=390[0m
+[0;32mI (178488) MAIN: STATE=ESTOP   | R= -2.1 P=-57.3 | dR=  1.1 dP= -0.6 dY= -1.7 | THR=390[0m
+[0;32mI (178688) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR=  0.9 dP=  0.3 dY= -1.8 | THR=390[0m
+[0;32mI (178888) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  3.0 dP= -1.9 dY= -1.7 | THR=390[0m
+[0;32mI (179088) MAIN: STATE=ESTOP   | R= -2.2 P=-57.3 | dR=  2.7 dP= -2.1 dY= -1.8 | THR=390[0m
+[0;32mI (179288) MAIN: STATE=ESTOP   | R= -2.2 P=-57.3 | dR= -0.7 dP=  1.6 dY= -1.8 | THR=390[0m
+[0;32mI (179488) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR= -0.2 dP=  1.1 dY= -1.7 | THR=390[0m
+[0;32mI (179688) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  4.3 dP= -3.2 dY= -1.7 | THR=390[0m
+[0;32mI (179888) MAIN: STATE=ESTOP   | R= -2.2 P=-57.3 | dR=  1.8 dP= -0.8 dY= -1.7 | THR=390[0m
+[0;32mI (180088) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR= -0.2 dP=  1.1 dY= -1.8 | THR=390[0m
+[0;32mI (180288) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR=  3.4 dP= -2.4 dY= -1.7 | THR=390[0m
+[0;32mI (180488) MAIN: STATE=ESTOP   | R= -2.2 P=-57.3 | dR=  0.9 dP= -0.0 dY= -1.8 | THR=390[0m
+[0;32mI (180688) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.6 dP=  0.2 dY= -1.8 | THR=390[0m
+[0;32mI (180888) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  2.1 dP= -1.4 dY= -1.8 | THR=390[0m
+[0;32mI (181088) MAIN: STATE=ESTOP   | R= -2.2 P=-57.3 | dR=  1.4 dP= -0.5 dY= -1.8 | THR=390[0m
+[0;32mI (181288) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR= -0.1 dP=  0.9 dY= -1.8 | THR=390[0m
+[0;32mI (181395) wifi:station: 5c:80:b6:ee:0c:ff leave, AID = 1, reason = 3, bss_flags is 756835, bss:0x3fca4798[0m
+[0;32mI (181396) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (181402) wifi:<ba-del>idx:2, tid:0[0m
+[0;32mI (181405) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (181488) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  2.5 dP= -1.7 dY= -1.7 | THR=390[0m
+[0;32mI (181688) MAIN: STATE=ESTOP   | R= -2.2 P=-57.3 | dR=  0.6 dP=  0.2 dY= -1.8 | THR=390[0m
+[0;32mI (181888) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR= -0.2 dP=  0.9 dY= -1.8 | THR=390[0m
+[0;32mI (182088) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  3.2 dP= -2.2 dY= -1.7 | THR=390[0m
+[0;32mI (182288) MAIN: STATE=ESTOP   | R= -2.2 P=-57.3 | dR=  1.5 dP= -0.5 dY= -1.9 | THR=390[0m
+[0;32mI (182488) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR= -1.6 dP=  2.4 dY= -1.9 | THR=390[0m
+[0;32mI (182688) MAIN: STATE=ESTOP   | R= -2.4 P=-57.1 | dR=  2.3 dP= -1.4 dY= -1.8 | THR=390[0m
+[0;32mI (182888) MAIN: STATE=ESTOP   | R= -2.4 P=-57.2 | dR=  3.8 dP= -2.9 dY= -1.6 | THR=390[0m
+[0;32mI (183088) MAIN: STATE=ESTOP   | R= -2.4 P=-57.2 | dR= -0.4 dP=  1.1 dY= -1.9 | THR=390[0m
+[0;32mI (183288) MAIN: STATE=ESTOP   | R= -2.4 P=-57.2 | dR= -2.6 dP=  3.1 dY= -1.9 | THR=390[0m
+[0;32mI (183488) MAIN: STATE=ESTOP   | R= -2.3 P=-57.3 | dR= -1.7 dP=  2.5 dY= -1.7 | THR=390[0m
+[0;32mI (183688) MAIN: STATE=ESTOP   | R= -2.2 P=-57.4 | dR=  1.7 dP= -0.7 dY= -1.9 | THR=390[0m
+[0;32mI (183888) MAIN: STATE=ESTOP   | R= -2.2 P=-57.4 | dR=  0.4 dP=  0.4 dY= -1.7 | THR=390[0m
+[0;32mI (184088) MAIN: STATE=ESTOP   | R= -2.4 P=-57.2 | dR= -0.2 dP=  1.0 dY= -1.8 | THR=390[0m
+[0;32mI (184288) MAIN: STATE=ESTOP   | R= -2.4 P=-57.2 | dR=  2.8 dP= -2.2 dY= -1.7 | THR=390[0m
+[0;32mI (184488) MAIN: STATE=ESTOP   | R= -2.3 P=-57.3 | dR=  0.5 dP=  0.3 dY= -1.8 | THR=390[0m
+[0;32mI (184688) MAIN: STATE=ESTOP   | R= -2.3 P=-57.3 | dR= -2.5 dP=  3.4 dY= -1.9 | THR=390[0m
+[0;32mI (184888) MAIN: STATE=ESTOP   | R= -2.3 P=-57.3 | dR= -1.3 dP=  1.9 dY= -1.8 | THR=390[0m
+[0;32mI (185088) MAIN: STATE=ESTOP   | R= -2.2 P=-57.4 | dR= -0.7 dP=  1.5 dY= -1.9 | THR=390[0m
+[0;32mI (185288) MAIN: STATE=ESTOP   | R= -2.3 P=-57.3 | dR= -4.0 dP=  4.8 dY= -1.8 | THR=390[0m
+[0;32mI (185488) MAIN: STATE=ESTOP   | R= -2.4 P=-57.2 | dR=  1.4 dP= -0.4 dY= -1.8 | THR=390[0m
+[0;32mI (185689) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  4.8 dP= -4.0 dY= -1.5 | THR=390[0m
+[0;32mI (185889) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR= -2.3 dP=  3.2 dY= -1.8 | THR=390[0m
+[0;32mI (186089) MAIN: STATE=ESTOP   | R= -2.5 P=-57.2 | dR= -3.6 dP=  4.1 dY= -1.9 | THR=390[0m
+[0;32mI (186289) MAIN: STATE=ESTOP   | R= -2.5 P=-57.2 | dR=  5.3 dP= -4.3 dY= -1.7 | THR=390[0m
+[0;32mI (186489) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  0.2 dP=  0.4 dY= -1.8 | THR=390[0m
+[0;32mI (186689) MAIN: STATE=ESTOP   | R= -2.4 P=-57.3 | dR= -3.9 dP=  4.6 dY= -2.0 | THR=390[0m
+[0;32mI (186889) MAIN: STATE=ESTOP   | R= -2.3 P=-57.3 | dR= -0.0 dP=  0.7 dY= -1.9 | THR=390[0m
+[0;32mI (187089) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  1.3 dP= -0.5 dY= -1.9 | THR=390[0m
+[0;32mI (187289) MAIN: STATE=ESTOP   | R= -2.4 P=-57.3 | dR=  0.8 dP= -0.1 dY= -1.9 | THR=390[0m
+[0;32mI (187489) MAIN: STATE=ESTOP   | R= -2.5 P=-57.2 | dR=  4.0 dP= -3.1 dY= -1.8 | THR=390[0m
+[0;32mI (187689) MAIN: STATE=ESTOP   | R= -2.4 P=-57.3 | dR=  2.9 dP= -1.9 dY= -1.7 | THR=390[0m
+[0;32mI (187889) MAIN: STATE=ESTOP   | R= -2.5 P=-57.2 | dR= -2.4 dP=  2.9 dY= -2.0 | THR=390[0m
+[0;32mI (188089) MAIN: STATE=ESTOP   | R= -2.5 P=-57.2 | dR= -1.6 dP=  1.9 dY= -1.9 | THR=390[0m
+[0;32mI (188289) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR= -0.7 dP=  1.3 dY= -2.0 | THR=390[0m
+[0;32mI (188489) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  0.5 dP=  0.2 dY= -1.8 | THR=390[0m
+[0;32mI (188689) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  4.1 dP= -3.1 dY= -1.7 | THR=390[0m
+[0;32mI (188889) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  4.2 dP= -3.2 dY= -1.7 | THR=390[0m
+[0;32mI (189089) MAIN: STATE=ESTOP   | R= -2.4 P=-57.3 | dR=  3.1 dP= -2.2 dY= -1.7 | THR=390[0m
+[0;32mI (189289) MAIN: STATE=ESTOP   | R= -2.4 P=-57.3 | dR=  5.2 dP= -4.3 dY= -1.8 | THR=390[0m
+[0;32mI (189489) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  3.7 dP= -2.8 dY= -1.7 | THR=390[0m
+[0;32mI (189689) MAIN: STATE=ESTOP   | R= -2.4 P=-57.3 | dR=  0.2 dP=  0.7 dY= -1.7 | THR=390[0m
+[0;32mI (189889) MAIN: STATE=ESTOP   | R= -2.5 P=-57.3 | dR=  2.3 dP= -1.1 dY= -1.8 | THR=390[0m
+[0;32mI (190090) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  4.2 dP= -3.4 dY= -1.5 | THR=390[0m
+[0;32mI (190290) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR= -3.3 dP=  4.0 dY= -2.1 | THR=390[0m
+[0;32mI (190490) MAIN: STATE=ESTOP   | R= -2.5 P=-57.3 | dR=  0.1 dP=  0.2 dY= -2.1 | THR=390[0m
+[0;32mI (190690) MAIN: STATE=ESTOP   | R= -2.4 P=-57.3 | dR=  4.0 dP= -3.0 dY= -1.8 | THR=390[0m
+[0;32mI (190890) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  3.3 dP= -2.8 dY= -1.9 | THR=390[0m
+[0;32mI (191090) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR= -2.5 dP=  3.2 dY= -2.0 | THR=390[0m
+[0;32mI (191290) MAIN: STATE=ESTOP   | R= -2.5 P=-57.3 | dR= -0.8 dP=  0.8 dY= -2.0 | THR=390[0m
+[0;32mI (191490) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  4.9 dP= -3.8 dY= -1.7 | THR=390[0m
+[0;32mI (191690) MAIN: STATE=ESTOP   | R= -2.3 P=-57.5 | dR= -0.4 dP=  1.1 dY= -1.7 | THR=390[0m
+[0;32mI (191890) MAIN: STATE=ESTOP   | R= -2.4 P=-57.3 | dR= -1.7 dP=  2.4 dY= -2.1 | THR=390[0m
+[0;32mI (192090) MAIN: STATE=ESTOP   | R= -2.4 P=-57.3 | dR=  2.6 dP= -1.9 dY= -1.9 | THR=390[0m
+[0;32mI (192290) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  2.4 dP= -2.0 dY= -1.8 | THR=390[0m
+[0;32mI (192490) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR= -1.2 dP=  1.9 dY= -1.9 | THR=390[0m
+[0;32mI (192690) MAIN: STATE=ESTOP   | R= -2.4 P=-57.3 | dR=  0.2 dP=  0.3 dY= -1.9 | THR=390[0m
+[0;32mI (192890) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  2.7 dP= -1.9 dY= -1.8 | THR=390[0m
+[0;32mI (193090) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  0.5 dP=  0.2 dY= -1.8 | THR=390[0m
+[0;32mI (193290) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR= -0.4 dP=  1.2 dY= -1.8 | THR=390[0m
+[0;32mI (193490) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  1.7 dP= -1.1 dY= -1.8 | THR=390[0m
+[0;32mI (193690) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  1.3 dP= -0.5 dY= -2.0 | THR=390[0m
+[0;32mI (193890) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR= -0.0 dP=  0.7 dY= -1.9 | THR=390[0m
+[0;32mI (194090) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.9 dP= -0.2 dY= -1.8 | THR=390[0m
+[0;32mI (194290) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  1.4 dP= -0.8 dY= -1.7 | THR=390[0m
+[0;32mI (194490) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  0.4 dP=  0.2 dY= -1.9 | THR=390[0m
+[0;32mI (194690) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.5 dP=  0.2 dY= -1.7 | THR=390[0m
+[0;32mI (194890) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  1.1 dP= -0.5 dY= -1.7 | THR=390[0m
+[0;32mI (195090) MAIN: STATE=ESTOP   | R= -2.3 P=-57.4 | dR=  0.8 dP=  0.2 dY= -2.0 | THR=390[0m
+[0;32mI (195290) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.5 dP=  0.1 dY= -2.0 | THR=390[0m
+[0;32mI (195490) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.9 dP= -0.2 dY= -1.7 | THR=390[0m
+[0;32mI (195690) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.9 dP= -0.1 dY= -1.7 | THR=390[0m
+[0;32mI (195890) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.7 dP=  0.1 dY= -2.0 | THR=390[0m
+[0;32mI (196090) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.7 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (196290) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.9 dP= -0.4 dY= -1.8 | THR=390[0m
+[0;32mI (196490) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.8 dP= -0.1 dY= -2.0 | THR=390[0m
+[0;32mI (196690) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.7 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (196890) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  1.1 dP= -0.2 dY= -1.8 | THR=390[0m
+[0;32mI (197090) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.7 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (197290) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.9 dP=  0.1 dY= -1.8 | THR=390[0m
+[0;32mI (197490) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.9 dP= -0.1 dY= -1.9 | THR=390[0m
+[0;32mI (197690) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.8 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (197890) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.8 dP= -0.2 dY= -2.0 | THR=390[0m
+[0;32mI (198090) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.7 dP= -0.3 dY= -2.0 | THR=390[0m
+[0;32mI (198290) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.9 dP= -0.1 dY= -2.1 | THR=390[0m
+[0;32mI (198490) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.8 dP= -0.2 dY= -2.0 | THR=390[0m
+[0;32mI (198690) MAIN: STATE=ESTOP   | R= -2.4 P=-57.4 | dR=  0.7 dP=  0.1 dY= -1.9 | THR=390[0m
+[0;32mI (198890) MAIN: STATE=ESTOP   | R= -2.2 P=-57.6 | dR=  0.1 dP=-10.0 dY=  2.1 | THR=390[0m
+[0;32mI (199090) MAIN: STATE=ESTOP   | R= -2.1 P=-58.2 | dR=  1.0 dP=-16.3 dY=-24.4 | THR=390[0m
+[0;32mI (199290) MAIN: STATE=ESTOP   | R= -2.8 P=-57.1 | dR= -0.2 dP= -2.7 dY= 14.7 | THR=390[0m
+[0;32mI (260698) MAIN: STATE=ESTOP   | R= -2.4 P=-57.0 | dR=  0.6 dP= -0.2 dY= -1.2 | THR=390[0m
+[0;32mI (260898) MAIN: STATE=ESTOP   | R= -2.4 P=-57.0 | dR=  1.1 dP= -0.2 dY= -1.4 | THR=390[0m
+[0;32mI (261098) MAIN: STATE=ESTOP   | R= -2.4 P=-57.1 | dR=  1.0 dP= -0.1 dY= -1.5 | THR=390[0m
+[0;32mI (261298) MAIN: STATE=ESTOP   | R= -2.4 P=-57.1 | dR=  0.8 dP= -0.1 dY= -1.4 | THR=390[0m
+[0;32mI (261498) MAIN: STATE=ESTOP   | R= -2.3 P=-57.1 | dR=  1.0 dP= -0.1 dY= -1.6 | THR=390[0m
+[0;32mI (261698) MAIN: STATE=ESTOP   | R= -2.3 P=-57.1 | dR=  1.0 dP= -0.0 dY= -1.4 | THR=390[0m
+[0;32mI (261898) MAIN: STATE=ESTOP   | R= -2.3 P=-57.1 | dR=  0.8 dP=  0.2 dY= -1.4 | THR=390[0m
+[0;32mI (262098) MAIN: STATE=ESTOP   | R= -2.3 P=-57.1 | dR=  0.9 dP=  0.1 dY= -1.4 | THR=390[0m
+[0;32mI (262298) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.9 dP=  0.1 dY= -1.6 | THR=390[0m
+[0;32mI (262498) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  1.0 dP= -0.0 dY= -1.6 | THR=390[0m
+[0;32mI (262699) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.9 dP=  0.1 dY= -1.5 | THR=390[0m
+[0;32mI (262899) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.9 dP=  0.0 dY= -1.5 | THR=390[0m
+[0;32mI (263099) MAIN: STATE=ESTOP   | R= -2.4 P=-57.1 | dR= -3.2 dP=  3.9 dY= -1.7 | THR=390[0m
+[0;32mI (263299) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.9 dP=  0.2 dY= -1.5 | THR=390[0m
+[0;32mI (263499) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  2.3 dP= -1.8 dY= -0.4 | THR=390[0m
+[0;32mI (263699) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.3 dP=  0.4 dY= -1.7 | THR=390[0m
+[0;32mI (263899) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.9 dP=  0.0 dY= -1.7 | THR=390[0m
+[0;32mI (264099) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.9 dP=  0.2 dY= -1.7 | THR=390[0m
+[0;32mI (264299) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.8 dP= -0.0 dY= -1.6 | THR=390[0m
+[0;32mI (264499) MAIN: STATE=ESTOP   | R= -2.3 P=-58.4 | dR=  0.9 dP=-106.5 dY=-14.9 | THR=390[0m
+[0;32mI (264699) MAIN: STATE=ESTOP   | R= -2.7 P=-65.4 | dR=  1.7 dP=-14.0 dY= -9.4 | THR=390[0m
+[0;32mI (264899) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR= 15.8 dP= 11.3 dY=-70.8 | THR=390[0m
+[0;32mI (265099) MAIN: STATE=ESTOP   | R= -3.3 P=-56.9 | dR= -3.5 dP=  1.8 dY=-14.7 | THR=390[0m
+[0;32mI (265299) MAIN: STATE=ESTOP   | R= -0.7 P=-58.9 | dR=-18.2 dP=  0.1 dY=  2.2 | THR=390[0m
+[0;32mI (265499) MAIN: STATE=ESTOP   | R= -0.6 P=-58.4 | dR= 48.5 dP= 29.0 dY= -1.3 | THR=390[0m
+[0;32mI (265700) MAIN: STATE=ESTOP   | R= -1.2 P=-57.1 | dR=-25.2 dP= -7.4 dY=  1.8 | THR=390[0m
+[0;32mI (265900) MAIN: STATE=ESTOP   | R=  1.9 P=-55.0 | dR= 23.9 dP=-22.3 dY=  4.2 | THR=390[0m
+[0;32mI (266100) MAIN: STATE=ESTOP   | R=  1.8 P=-52.0 | dR=  8.5 dP=  4.8 dY=  2.2 | THR=390[0m
+[0;32mI (266300) MAIN: STATE=ESTOP   | R= -6.1 P=-49.0 | dR= 23.5 dP=  2.8 dY=  2.9 | THR=390[0m
+[0;32mI (266500) MAIN: STATE=ESTOP   | R= -3.2 P=-57.6 | dR=-207.2 dP=121.2 dY=-42.8 | THR=390[0m
+[0;32mI (266700) MAIN: STATE=ESTOP   | R=  0.7 P=-55.0 | dR=-76.8 dP=  0.7 dY=-43.6 | THR=390[0m
+[0;32mI (266901) MAIN: STATE=ESTOP   | R= -0.2 P=-58.5 | dR= 62.0 dP=-13.3 dY= -0.3 | THR=390[0m
+[0;32mI (267101) MAIN: STATE=ESTOP   | R= -1.7 P=-57.6 | dR= 10.2 dP= 19.6 dY=-28.6 | THR=390[0m
+[0;32mI (267301) MAIN: STATE=ESTOP   | R= -0.3 P=-59.3 | dR=-17.2 dP= 22.3 dY= 23.9 | THR=390[0m
+[0;32mI (267501) MAIN: STATE=ESTOP   | R=  1.9 P=-61.7 | dR= 49.2 dP=-100.3 dY= -4.6 | THR=390[0m
+[0;32mI (267701) MAIN: STATE=ESTOP   | R=  1.3 P=-59.0 | dR=195.4 dP= 66.4 dY= 43.6 | THR=390[0m
+[0;32mI (267901) MAIN: STATE=ESTOP   | R=  1.0 P=-68.2 | dR= 33.0 dP= -6.2 dY=-48.3 | THR=390[0m
+[0;32mI (268101) MAIN: STATE=ESTOP   | R=  3.1 P=-69.4 | dR=  0.7 dP= -1.6 dY= 35.9 | THR=390[0m
+[0;32mI (268301) MAIN: STATE=ESTOP   | R=  2.4 P=-65.0 | dR= -9.1 dP= 55.1 dY=-16.0 | THR=390[0m
+[0;32mI (268501) MAIN: STATE=ESTOP   | R=  1.4 P=-59.0 | dR=  1.3 dP= 27.3 dY= 11.9 | THR=390[0m
+[0;32mI (268701) MAIN: STATE=ESTOP   | R=  1.4 P=-63.3 | dR=  3.6 dP=  7.2 dY= -5.0 | THR=390[0m
+[0;32mI (268901) MAIN: STATE=ESTOP   | R=  2.0 P=-64.8 | dR=  0.9 dP= 14.3 dY=-18.6 | THR=390[0m
+[0;32mI (269101) MAIN: STATE=ESTOP   | R=  2.1 P=-63.9 | dR=  0.5 dP= -3.5 dY=  7.7 | THR=390[0m
+[0;32mI (269301) MAIN: STATE=ESTOP   | R=  3.4 P=-66.7 | dR=  5.2 dP=-11.9 dY=  2.4 | THR=390[0m
+[0;32mI (269501) MAIN: STATE=ESTOP   | R=  3.0 P=-65.8 | dR= -5.5 dP= 22.6 dY= -6.3 | THR=390[0m
+[0;32mI (269701) MAIN: STATE=ESTOP   | R=  2.1 P=-58.0 | dR= -4.5 dP= 53.0 dY=  8.3 | THR=390[0m
+[0;32mI (269901) MAIN: STATE=ESTOP   | R=  1.4 P=-48.1 | dR=  5.4 dP=-26.4 dY=  8.2 | THR=390[0m
+[0;32mI (270101) MAIN: STATE=ESTOP   | R=  1.9 P=-53.3 | dR=  5.3 dP=-49.3 dY=  6.2 | THR=390[0m
+[0;32mI (270301) MAIN: STATE=ESTOP   | R=  1.8 P=-56.5 | dR=  1.8 dP=-36.8 dY=  6.1 | THR=390[0m
+[0;32mI (270501) MAIN: STATE=ESTOP   | R=  2.1 P=-59.9 | dR= 13.9 dP=-53.8 dY=  8.4 | THR=390[0m
+[0;32mI (270701) MAIN: STATE=ESTOP   | R=  2.0 P=-59.1 | dR=-61.1 dP=-22.5 dY=  6.4 | THR=390[0m
+[0;32mI (270901) MAIN: STATE=ESTOP   | R=  0.3 P=-62.4 | dR=-82.5 dP= 70.8 dY= 21.8 | THR=390[0m
+[0;32mI (271101) MAIN: STATE=ESTOP   | R=  0.2 P=-65.6 | dR=-42.7 dP= -6.1 dY=  2.7 | THR=390[0m
+[0;32mI (271301) MAIN: STATE=ESTOP   | R= -2.4 P=-65.6 | dR= 69.2 dP=-10.5 dY=-104.3 | THR=390[0m
+[0;32mI (271501) MAIN: STATE=ESTOP   | R=  0.6 P=-54.2 | dR= 13.8 dP= 92.4 dY= -7.5 | THR=390[0m
+[0;32mI (271701) MAIN: STATE=ESTOP   | R= -0.7 P=-53.2 | dR=  0.5 dP=-38.5 dY=  2.9 | THR=390[0m
+[0;32mI (271901) MAIN: STATE=ESTOP   | R= -1.6 P=-55.1 | dR=-13.2 dP=-13.2 dY= -3.0 | THR=390[0m
+[0;32mI (272101) MAIN: STATE=ESTOP   | R= -1.5 P=-55.7 | dR=  4.7 dP=  0.6 dY= -6.0 | THR=390[0m
+[0;32mI (272301) MAIN: STATE=ESTOP   | R= -2.1 P=-55.1 | dR=  6.9 dP= -4.4 dY= 10.9 | THR=390[0m
+[0;32mI (272501) MAIN: STATE=ESTOP   | R= -1.7 P=-56.1 | dR=  5.1 dP= -2.0 dY= -4.6 | THR=390[0m
+[0;32mI (272701) MAIN: STATE=ESTOP   | R= -2.1 P=-56.4 | dR=  4.8 dP=  1.1 dY=  7.6 | THR=390[0m
+[0;32mI (272901) MAIN: STATE=ESTOP   | R= -2.0 P=-56.3 | dR=  0.6 dP=  3.8 dY= -3.4 | THR=390[0m
+[0;32mI (273101) MAIN: STATE=ESTOP   | R= -2.0 P=-56.7 | dR=  5.0 dP=  1.4 dY= -1.6 | THR=390[0m
+[0;32mI (273301) MAIN: STATE=ESTOP   | R= -1.9 P=-57.2 | dR=  3.1 dP=  4.2 dY= -1.0 | THR=390[0m
+[0;32mI (273501) MAIN: STATE=ESTOP   | R= -2.2 P=-56.9 | dR= -1.5 dP=  2.5 dY=  5.2 | THR=390[0m
+[0;32mI (273701) MAIN: STATE=ESTOP   | R= -2.1 P=-56.9 | dR= -0.1 dP= 13.4 dY=  2.3 | THR=390[0m
+[0;32mI (273901) MAIN: STATE=ESTOP   | R= -2.2 P=-57.1 | dR=  0.8 dP=  0.5 dY= -1.6 | THR=390[0m
+[0;32mI (274101) MAIN: STATE=ESTOP   | R= -2.2 P=-57.1 | dR=  1.2 dP= -0.4 dY= -1.6 | THR=390[0m
+[0;32mI (274301) MAIN: STATE=ESTOP   | R= -2.2 P=-57.2 | dR=  0.9 dP=  0.0 dY= -1.7 | THR=390[0m
+[0;32mI (274501) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.7 dP= -0.1 dY= -1.7 | THR=390[0m
+[0;32mI (274701) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.8 dP= -0.2 dY= -1.6 | THR=390[0m
+[0;32mI (274901) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  0.9 dP= -0.1 dY= -1.7 | THR=390[0m
+[0;32mI (275101) MAIN: STATE=ESTOP   | R= -2.3 P=-57.2 | dR=  1.6 dP= -0.3 dY= -1.1 | THR=390[0m
+[0;32mI (275301) MAIN: STATE=ESTOP   | R= -1.6 P=-57.3 | dR= 10.5 dP=  4.8 dY=-19.7 | THR=390[0m
+[0;32mI (275501) MAIN: STATE=ESTOP   | R= -3.0 P=-56.8 | dR=  3.1 dP= -2.1 dY=-42.1 | THR=390[0m
+[0;32mI (275701) MAIN: STATE=ESTOP   | R= -3.1 P=-56.6 | dR=  1.1 dP=  1.8 dY= -2.2 | THR=390[0m
+[0;32mI (275902) MAIN: STATE=ESTOP   | R= -3.1 P=-56.6 | dR=  0.9 dP= -7.1 dY= -8.1 | THR=390[0m
+[0;32mI (276102) MAIN: STATE=ESTOP   | R= -3.3 P=-56.2 | dR= -0.3 dP=  8.2 dY=  1.8 | THR=390[0m
+[0;32mI (276302) MAIN: STATE=ESTOP   | R= -3.8 P=-55.2 | dR= 16.2 dP=  1.2 dY= -8.4 | THR=390[0m
+[0;32mI (276502) MAIN: STATE=ESTOP   | R= -5.0 P=-56.0 | dR=-40.2 dP=  0.5 dY= -0.1 | THR=390[0m
+[0;32mI (276702) MAIN: STATE=ESTOP   | R= -5.5 P=-56.6 | dR= 21.4 dP= -2.6 dY= -3.3 | THR=390[0m
+[0;32mI (276902) MAIN: STATE=ESTOP   | R= -4.9 P=-55.5 | dR=  9.8 dP=  4.0 dY= -0.1 | THR=390[0m
+[0;32mI (277102) MAIN: STATE=ESTOP   | R= -4.0 P=-55.3 | dR= -0.8 dP=  9.1 dY=  6.8 | THR=390[0m
+[0;32mI (277302) MAIN: STATE=ESTOP   | R= -2.0 P=-58.0 | dR= -4.2 dP=  4.9 dY= -7.7 | THR=390[0m
+[0;32mI (277502) MAIN: STATE=ESTOP   | R= -3.3 P=-56.8 | dR= 17.6 dP=-19.1 dY=  0.1 | THR=390[0m
+[0;32mI (277702) MAIN: STATE=ESTOP   | R= -2.9 P=-57.5 | dR=  7.7 dP=-12.0 dY= -2.0 | THR=390[0m
+[0;32mI (277902) MAIN: STATE=ESTOP   | R= -3.0 P=-57.5 | dR=  1.0 dP= -1.6 dY= -3.1 | THR=390[0m
+[0;32mI (278102) MAIN: STATE=ESTOP   | R= -3.0 P=-57.8 | dR= 10.3 dP=-10.4 dY=  0.1 | THR=390[0m
+[0;32mI (278302) MAIN: STATE=ESTOP   | R= -3.0 P=-58.1 | dR= -0.9 dP= -0.1 dY= -1.8 | THR=390[0m
+[0;32mI (278502) MAIN: STATE=ESTOP   | R= -3.5 P=-58.2 | dR=  0.4 dP=  1.6 dY= -2.0 | THR=390[0m
+[0;32mI (278702) MAIN: STATE=ESTOP   | R= -3.1 P=-57.6 | dR= -0.5 dP=  8.8 dY= -1.9 | THR=390[0m
+[0;32mI (278902) MAIN: STATE=ESTOP   | R= -3.0 P=-57.4 | dR= -2.6 dP=  2.9 dY= -2.8 | THR=390[0m
+[0;32mI (279102) MAIN: STATE=ESTOP   | R= -2.9 P=-57.3 | dR= -1.0 dP=  1.7 dY= -1.7 | THR=390[0m
+[0;32mI (279302) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -8.6 dP=  7.6 dY= -4.4 | THR=390[0m
+[0;32mI (279502) MAIN: STATE=ESTOP   | R= -2.8 P=-56.7 | dR=  0.3 dP=  2.3 dY= -3.3 | THR=390[0m
+[0;32mI (279702) MAIN: STATE=ESTOP   | R= -2.7 P=-57.4 | dR=  9.2 dP=-24.4 dY= -5.3 | THR=390[0m
+[0;32mI (279902) MAIN: STATE=ESTOP   | R= -2.7 P=-57.4 | dR= -7.2 dP=  8.7 dY= -1.7 | THR=390[0m
+[0;32mI (280102) MAIN: STATE=ESTOP   | R= -2.8 P=-57.3 | dR=  6.0 dP= -6.0 dY= -1.9 | THR=390[0m
+[0;32mI (280302) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.6 dP=  0.2 dY= -1.6 | THR=390[0m
+[0;32mI (280502) MAIN: STATE=ESTOP   | R= -2.7 P=-57.3 | dR= -1.3 dP=  2.5 dY= -1.9 | THR=390[0m
+[0;32mI (280702) MAIN: STATE=ESTOP   | R= -2.7 P=-57.3 | dR=  3.5 dP= -2.6 dY= -1.6 | THR=390[0m
+[0;32mI (280902) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.2 dP=  0.6 dY= -1.6 | THR=390[0m
+[0;32mI (281102) MAIN: STATE=ESTOP   | R= -2.7 P=-57.3 | dR=  0.5 dP= -0.1 dY= -1.7 | THR=390[0m
+[0;32mI (281302) MAIN: STATE=ESTOP   | R= -2.6 P=-57.3 | dR=  2.0 dP= -1.2 dY= -1.6 | THR=390[0m
+[0;32mI (281502) MAIN: STATE=ESTOP   | R= -2.6 P=-57.3 | dR= -0.1 dP=  0.6 dY= -1.8 | THR=390[0m
+[0;32mI (281702) MAIN: STATE=ESTOP   | R= -2.7 P=-57.3 | dR=  1.3 dP= -0.7 dY= -1.7 | THR=390[0m
+[0;32mI (281902) MAIN: STATE=ESTOP   | R= -2.6 P=-57.3 | dR=  0.7 dP=  0.1 dY= -1.5 | THR=390[0m
+[0;32mI (282102) MAIN: STATE=ESTOP   | R= -2.7 P=-57.3 | dR=  0.6 dP= -0.0 dY= -1.7 | THR=390[0m
+[0;32mI (282302) MAIN: STATE=ESTOP   | R= -2.6 P=-57.3 | dR=  1.3 dP= -0.6 dY= -1.8 | THR=390[0m
+[0;32mI (282502) MAIN: STATE=ESTOP   | R= -2.6 P=-57.3 | dR=  0.4 dP=  0.2 dY= -1.7 | THR=390[0m
+[0;32mI (282702) MAIN: STATE=ESTOP   | R= -2.7 P=-57.3 | dR=  1.1 dP= -0.4 dY= -1.6 | THR=390[0m
+[0;32mI (282902) MAIN: STATE=ESTOP   | R= -2.7 P=-57.3 | dR=  0.8 dP= -0.1 dY= -1.8 | THR=390[0m
+[0;32mI (283102) MAIN: STATE=ESTOP   | R= -3.1 P=-56.8 | dR=-10.2 dP= 11.9 dY=-49.1 | THR=390[0m
+[0;32mI (283302) MAIN: STATE=ESTOP   | R= -2.4 P=-57.5 | dR= -0.2 dP= -2.3 dY= -1.6 | THR=390[0m
+[0;32mI (283502) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  4.9 dP= -4.4 dY= -1.7 | THR=390[0m
+[0;32mI (283702) MAIN: STATE=ESTOP   | R= -2.6 P=-57.3 | dR= -0.0 dP=  0.6 dY= -1.7 | THR=390[0m
+[0;32mI (283902) MAIN: STATE=ESTOP   | R= -2.6 P=-57.3 | dR= -1.0 dP=  1.6 dY= -1.8 | THR=390[0m
+[0;32mI (284102) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= 17.2 dP=-12.2 dY= -3.9 | THR=390[0m
+[0;32mI (284302) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR= 13.4 dP= -8.0 dY= -2.5 | THR=390[0m
+[0;32mI (284503) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR= -1.6 dP=  1.5 dY= -1.6 | THR=390[0m
+[0;32mI (284703) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  6.2 dP= -5.5 dY= -1.9 | THR=390[0m
+[0;32mI (284903) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.3 dP=  0.5 dY= -1.7 | THR=390[0m
+[0;32mI (285103) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  5.1 dP= -4.5 dY= -1.6 | THR=390[0m
+[0;32mI (285303) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR= -2.2 dP=  3.4 dY= -1.9 | THR=390[0m
+[0;32mI (285503) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.2 dP=  0.7 dY= -1.8 | THR=390[0m
+[0;32mI (285703) MAIN: STATE=ESTOP   | R= -2.5 P=-57.4 | dR=  2.3 dP= -1.6 dY= -2.0 | THR=390[0m
+[0;32mI (285903) MAIN: STATE=ESTOP   | R= -2.5 P=-57.4 | dR=  1.6 dP= -1.1 dY= -1.9 | THR=390[0m
+[0;32mI (286103) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  1.4 dP= -1.0 dY= -1.7 | THR=390[0m
+[0;32mI (286303) MAIN: STATE=ESTOP   | R= -2.5 P=-57.4 | dR=  1.5 dP= -1.1 dY= -1.8 | THR=390[0m
+[0;32mI (286503) MAIN: STATE=ESTOP   | R= -2.5 P=-57.4 | dR=  1.0 dP= -0.5 dY= -1.8 | THR=390[0m
+[0;32mI (286703) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  1.2 dP= -0.5 dY= -1.8 | THR=390[0m
+[0;32mI (286903) MAIN: STATE=ESTOP   | R= -2.5 P=-57.4 | dR=  1.2 dP= -0.4 dY= -1.7 | THR=390[0m
+[0;32mI (287103) MAIN: STATE=ESTOP   | R= -2.5 P=-57.4 | dR=  0.9 dP= -0.3 dY= -1.8 | THR=390[0m
+[0;32mI (287303) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  1.1 dP= -0.5 dY= -1.7 | THR=390[0m
+[0;32mI (287503) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  1.0 dP= -0.4 dY= -1.8 | THR=390[0m
+[0;32mI (287703) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.9 dP= -0.3 dY= -1.7 | THR=390[0m
+[0;32mI (287903) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.9 dP= -0.4 dY= -1.9 | THR=390[0m
+[0;32mI (288103) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.4 dY= -1.7 | THR=390[0m
+[0;32mI (288303) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.3 dY= -1.8 | THR=390[0m
+[0;32mI (288503) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.9 dP= -0.1 dY= -1.8 | THR=390[0m
+[0;32mI (288703) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.9 dP= -0.2 dY= -1.7 | THR=390[0m
+[0;32mI (288903) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.7 dP= -0.3 dY= -1.8 | THR=390[0m
+[0;32mI (289103) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.3 dY= -1.9 | THR=390[0m
+[0;32mI (289303) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.2 dY= -1.8 | THR=390[0m
+[0;32mI (289503) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.9 dP= -0.4 dY= -1.8 | THR=390[0m
+[0;32mI (289703) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.2 dY= -1.8 | THR=390[0m
+[0;32mI (289903) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.3 dY= -1.9 | THR=390[0m
+[0;32mI (290103) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.2 dY= -1.6 | THR=390[0m
+[0;32mI (290303) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.9 dP= -0.1 dY= -1.9 | THR=390[0m
+[0;32mI (290503) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.6 dP= -0.5 dY= -1.8 | THR=390[0m
+[0;32mI (290703) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.7 dP=  0.0 dY= -1.7 | THR=390[0m
+[0;32mI (290903) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.9 dP= -0.2 dY= -1.7 | THR=390[0m
+[0;32mI (291103) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.6 dP= -0.5 dY= -1.9 | THR=390[0m
+[0;32mI (291303) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.7 dP= -0.3 dY= -1.7 | THR=390[0m
+[0;32mI (291503) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.1 dY= -1.8 | THR=390[0m
+[0;32mI (291703) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.3 dY= -1.8 | THR=390[0m
+[0;32mI (291903) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.7 dP= -0.1 dY= -1.8 | THR=390[0m
+[0;32mI (292103) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (292303) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.9 dP= -0.0 dY= -1.8 | THR=390[0m
+[0;32mI (292503) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.3 dY= -1.8 | THR=390[0m
+[0;32mI (292703) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.7 dP= -0.3 dY= -2.0 | THR=390[0m
+[0;32mI (292903) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (293104) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.2 dY= -1.8 | THR=390[0m
+[0;32mI (293304) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.9 dP= -0.2 dY= -1.8 | THR=390[0m
+[0;32mI (293504) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.9 dP= -0.4 dY= -2.0 | THR=390[0m
+[0;32mI (293704) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.7 dP= -0.2 dY= -1.8 | THR=390[0m
+[0;32mI (293904) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.4 dY= -1.8 | THR=390[0m
+[0;32mI (294104) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.2 dY= -1.7 | THR=390[0m
+[0;32mI (294304) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.7 dP= -0.1 dY= -1.7 | THR=390[0m
+[0;32mI (294504) MAIN: STATE=ESTOP   | R= -2.7 P=-57.4 | dR=  0.7 dP= -0.0 dY= -1.9 | THR=390[0m
+[0;32mI (294704) MAIN: STATE=ESTOP   | R= -2.7 P=-57.4 | dR=  0.9 dP= -0.3 dY= -1.9 | THR=390[0m
+[0;32mI (294904) MAIN: STATE=ESTOP   | R= -2.7 P=-57.4 | dR=  0.6 dP= -0.4 dY= -1.9 | THR=390[0m
+[0;32mI (295104) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.6 dP= -0.3 dY= -1.9 | THR=390[0m
+[0;32mI (295304) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.8 dP= -0.3 dY= -1.8 | THR=390[0m
+[0;32mI (295504) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.7 dP= -0.1 dY= -1.8 | THR=390[0m
+[0;32mI (295704) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.9 dP= -0.3 dY= -1.8 | THR=390[0m
+[0;32mI (295904) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.7 dP= -0.3 dY= -1.8 | THR=390[0m
+[0;32mI (296104) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  0.8 dP= -0.2 dY= -1.8 | THR=390[0m
+[0;32mI (296304) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  0.7 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (296504) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  0.6 dP= -0.1 dY= -2.0 | THR=390[0m
+[0;32mI (296704) MAIN: STATE=ESTOP   | R= -2.7 P=-57.5 | dR=  0.8 dP= -0.4 dY= -1.8 | THR=390[0m
+[0;32mI (296904) MAIN: STATE=ESTOP   | R= -2.7 P=-57.5 | dR=  0.7 dP= -0.2 dY= -1.7 | THR=390[0m
+[0;32mI (297104) MAIN: STATE=ESTOP   | R= -2.7 P=-57.4 | dR=  2.3 dP= -1.7 dY= -1.7 | THR=390[0m
+[0;32mI (297305) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  0.5 dP=  0.2 dY= -1.8 | THR=390[0m
+[0;32mI (297505) MAIN: STATE=ESTOP   | R= -2.7 P=-57.4 | dR= -3.4 dP=  3.7 dY= -1.9 | THR=390[0m
+[0;32mI (297705) MAIN: STATE=ESTOP   | R= -2.7 P=-57.4 | dR=  4.6 dP= -4.1 dY= -1.5 | THR=390[0m
+[0;32mI (297905) MAIN: STATE=ESTOP   | R= -2.6 P=-57.6 | dR= -2.3 dP=  2.9 dY= -1.7 | THR=390[0m
+[0;32mI (298105) MAIN: STATE=ESTOP   | R= -2.7 P=-57.4 | dR= -0.4 dP=  1.0 dY= -1.8 | THR=390[0m
+[0;32mI (298305) MAIN: STATE=ESTOP   | R= -2.7 P=-57.5 | dR=  4.3 dP= -4.0 dY= -1.8 | THR=390[0m
+[0;32mI (298505) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR= -0.3 dP=  0.9 dY= -1.8 | THR=390[0m
+[0;32mI (298705) MAIN: STATE=ESTOP   | R= -2.8 P=-57.4 | dR=  0.4 dP=  0.1 dY= -1.9 | THR=390[0m
+[0;32mI (298905) MAIN: STATE=ESTOP   | R= -2.7 P=-57.5 | dR=  2.4 dP= -2.3 dY= -1.6 | THR=390[0m
+[0;32mI (299105) MAIN: STATE=ESTOP   | R= -2.7 P=-57.5 | dR=  8.2 dP= -7.8 dY= -1.8 | THR=390[0m
+[0;32mI (299305) MAIN: STATE=ESTOP   | R= -2.7 P=-57.5 | dR= -1.7 dP=  2.3 dY= -1.9 | THR=390[0m
+[0;32mI (299505) MAIN: STATE=ESTOP   | R= -2.7 P=-57.5 | dR= -1.8 dP=  2.1 dY= -1.9 | THR=390[0m
+[0;32mI (299705) MAIN: STATE=ESTOP   | R= -2.8 P=-57.3 | dR= 10.9 dP= -8.9 dY=  0.1 | THR=390[0m
+[0;32mI (299905) MAIN: STATE=ESTOP   | R= -2.7 P=-57.4 | dR= -6.9 dP=  3.9 dY=-21.2 | THR=390[0m
+[0;32mI (300105) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  7.1 dP=  3.3 dY=  2.5 | THR=390[0m
+[0;32mI (300305) MAIN: STATE=ESTOP   | R= -2.5 P=-57.2 | dR= 10.4 dP=-20.0 dY=-12.8 | THR=390[0m
+[0;32mI (300505) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=-13.2 dP=  1.3 dY=-25.5 | THR=390[0m
+[0;32mI (300705) MAIN: STATE=ESTOP   | R= -2.1 P=-56.1 | dR= -8.7 dP=  7.6 dY= -2.2 | THR=390[0m
+[0;32mI (300905) MAIN: STATE=ESTOP   | R= -3.4 P=-56.2 | dR=-16.7 dP=  9.1 dY= -5.7 | THR=390[0m
+[0;32mI (301105) MAIN: STATE=ESTOP   | R= -2.9 P=-57.6 | dR= -2.9 dP= 15.8 dY= -4.2 | THR=390[0m
+[0;32mI (301305) MAIN: STATE=ESTOP   | R= -4.2 P=-57.7 | dR=-20.6 dP= 18.1 dY=  7.8 | THR=390[0m
+[0;32mI (301505) MAIN: STATE=ESTOP   | R= -2.9 P=-59.2 | dR= 29.1 dP= 11.0 dY=-11.4 | THR=390[0m
+[0;32mI (301706) MAIN: STATE=ESTOP   | R= -1.2 P=-59.5 | dR=  1.9 dP=-12.6 dY=  4.2 | THR=390[0m
+[0;32mI (301906) MAIN: STATE=ESTOP   | R= -0.0 P=-59.5 | dR=  6.3 dP= -0.8 dY= -2.7 | THR=390[0m
+[0;32mI (302106) MAIN: STATE=ESTOP   | R= -0.3 P=-59.5 | dR=  0.1 dP= -3.0 dY= -2.7 | THR=390[0m
+[0;32mI (302306) MAIN: STATE=ESTOP   | R= -0.0 P=-59.2 | dR=  0.6 dP= -1.4 dY= -1.5 | THR=390[0m
+[0;32mI (302506) MAIN: STATE=ESTOP   | R=  0.2 P=-58.9 | dR=  1.4 dP=  4.4 dY= -1.6 | THR=390[0m
+[0;32mI (302706) MAIN: STATE=ESTOP   | R=  0.9 P=-58.6 | dR= 10.8 dP= -5.2 dY= -1.8 | THR=390[0m
+[0;32mI (302906) MAIN: STATE=ESTOP   | R=  2.9 P=-58.0 | dR=  3.4 dP= 10.2 dY= -3.1 | THR=390[0m
+[0;32mI (303106) MAIN: STATE=ESTOP   | R=  3.9 P=-58.0 | dR=  3.1 dP= -1.1 dY=  0.6 | THR=390[0m
+[0;32mI (303306) MAIN: STATE=ESTOP   | R=  2.1 P=-57.4 | dR=-19.6 dP= -4.3 dY= -1.1 | THR=390[0m
+[0;32mI (303506) MAIN: STATE=ESTOP   | R= -2.5 P=-57.4 | dR=-15.8 dP= 24.8 dY=  1.5 | THR=390[0m
+[0;32mI (303706) MAIN: STATE=ESTOP   | R= -4.2 P=-56.5 | dR= -4.0 dP=  2.3 dY= -1.4 | THR=390[0m
+[0;32mI (303906) MAIN: STATE=ESTOP   | R= -5.8 P=-55.7 | dR= -0.8 dP= -1.0 dY= -0.9 | THR=390[0m
+[0;32mI (304106) MAIN: STATE=ESTOP   | R= -6.7 P=-55.5 | dR= -4.0 dP= -0.4 dY= -0.4 | THR=390[0m
+[0;32mI (304306) MAIN: STATE=ESTOP   | R= -9.2 P=-56.0 | dR=  3.1 dP=  4.1 dY= -3.3 | THR=390[0m
+[0;32mI (304506) MAIN: STATE=ESTOP   | R= -8.4 P=-56.2 | dR=  6.5 dP=  0.9 dY= -5.6 | THR=390[0m
+[0;32mI (304706) MAIN: STATE=ESTOP   | R= -3.9 P=-55.9 | dR= 12.2 dP= -2.7 dY=  0.6 | THR=390[0m
+[0;32mI (304906) MAIN: STATE=ESTOP   | R= -4.5 P=-56.4 | dR=  6.4 dP=  2.2 dY= -2.8 | THR=390[0m
+[0;32mI (305106) MAIN: STATE=ESTOP   | R= -3.7 P=-56.7 | dR=  4.0 dP= -2.3 dY= -1.0 | THR=390[0m
+[0;32mI (305306) MAIN: STATE=ESTOP   | R= -2.0 P=-57.0 | dR=  3.7 dP= -0.5 dY= -3.1 | THR=390[0m
+[0;32mI (305506) MAIN: STATE=ESTOP   | R= -1.7 P=-56.9 | dR= -0.6 dP=  0.7 dY= -2.2 | THR=390[0m
+[0;32mI (305706) MAIN: STATE=ESTOP   | R= -1.3 P=-56.9 | dR=  1.0 dP=  1.1 dY= -3.3 | THR=390[0m
+[0;32mI (305906) MAIN: STATE=ESTOP   | R= -1.0 P=-55.6 | dR=  2.3 dP=  5.7 dY= -0.6 | THR=390[0m
+[0;32mI (306106) MAIN: STATE=ESTOP   | R= -0.2 P=-55.2 | dR=  0.5 dP= -5.3 dY= -1.1 | THR=390[0m
+[0;32mI (306306) MAIN: STATE=ESTOP   | R= -0.3 P=-56.1 | dR=  0.5 dP= -3.5 dY= -0.9 | THR=390[0m
+[0;32mI (306506) MAIN: STATE=ESTOP   | R= -0.9 P=-56.6 | dR= 21.7 dP= -9.2 dY= -1.8 | THR=390[0m
+[0;32mI (306706) MAIN: STATE=ESTOP   | R= -1.0 P=-56.6 | dR=  2.1 dP=-10.1 dY= -5.7 | THR=390[0m
+[0;32mI (306906) MAIN: STATE=ESTOP   | R= -1.4 P=-57.5 | dR=  0.7 dP=  2.6 dY= -3.1 | THR=390[0m
+[0;32mI (307106) MAIN: STATE=ESTOP   | R= -1.6 P=-58.1 | dR=-14.3 dP= -9.9 dY= -1.1 | THR=390[0m
+[0;32mI (307306) MAIN: STATE=ESTOP   | R= -2.3 P=-58.3 | dR= -6.5 dP= -6.7 dY= -6.9 | THR=390[0m
+[0;32mI (307506) MAIN: STATE=ESTOP   | R= -1.9 P=-58.4 | dR=  5.4 dP=  5.9 dY=  5.2 | THR=390[0m
+[0;32mI (307706) MAIN: STATE=ESTOP   | R= -2.0 P=-58.3 | dR=  1.9 dP= -2.6 dY= -1.3 | THR=390[0m
+[0;32mI (307906) MAIN: STATE=ESTOP   | R= -2.1 P=-58.1 | dR= -2.3 dP=  2.7 dY= -2.0 | THR=390[0m
+[0;32mI (308106) MAIN: STATE=ESTOP   | R= -2.2 P=-58.0 | dR=  0.3 dP=  0.3 dY= -1.9 | THR=390[0m
+[0;32mI (308306) MAIN: STATE=ESTOP   | R= -2.2 P=-57.9 | dR=  1.5 dP= -1.1 dY= -1.9 | THR=390[0m
+[0;32mI (308506) MAIN: STATE=ESTOP   | R= -2.3 P=-57.8 | dR=  0.6 dP= -0.4 dY= -1.9 | THR=390[0m
+[0;32mI (308706) MAIN: STATE=ESTOP   | R= -2.3 P=-57.7 | dR= -1.6 dP=  1.1 dY= -0.2 | THR=390[0m
+[0;32mI (308906) MAIN: STATE=ESTOP   | R= -2.3 P=-57.7 | dR= -1.0 dP=  1.1 dY= -1.8 | THR=390[0m
+[0;32mI (309106) MAIN: STATE=ESTOP   | R= -2.3 P=-57.7 | dR=  1.9 dP= -1.6 dY= -1.7 | THR=390[0m
+[0;32mI (309306) MAIN: STATE=ESTOP   | R= -2.4 P=-57.6 | dR=  3.2 dP= -2.7 dY= -1.7 | THR=390[0m
+[0;32mI (309506) MAIN: STATE=ESTOP   | R= -2.4 P=-57.6 | dR= -1.0 dP=  1.7 dY= -2.1 | THR=390[0m
+[0;32mI (309706) MAIN: STATE=ESTOP   | R= -2.4 P=-57.6 | dR= -0.5 dP=  1.4 dY= -2.0 | THR=390[0m
+[0;32mI (309906) MAIN: STATE=ESTOP   | R= -2.4 P=-57.6 | dR=  2.8 dP= -2.4 dY= -1.7 | THR=390[0m
+[0;32mI (310107) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  2.3 dP= -1.7 dY= -1.7 | THR=390[0m
+[0;32mI (310308) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.4 dP=  1.0 dY= -2.0 | THR=390[0m
+[0;32mI (310508) MAIN: STATE=ESTOP   | R= -2.4 P=-57.6 | dR=  0.4 dP=  0.4 dY= -1.9 | THR=390[0m
+[0;32mI (310708) MAIN: STATE=ESTOP   | R= -2.4 P=-57.5 | dR=  5.2 dP= -5.0 dY= -1.7 | THR=390[0m
+[0;32mI (310908) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.4 dP= -0.1 dY= -1.8 | THR=390[0m
+[0;32mI (311108) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -1.7 dP=  2.2 dY= -2.0 | THR=390[0m
+[0;32mI (311308) MAIN: STATE=ESTOP   | R= -2.4 P=-57.5 | dR= -0.1 dP=  0.7 dY= -1.9 | THR=390[0m
+[0;32mI (311508) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  1.9 dP= -1.6 dY= -1.8 | THR=390[0m
+[0;32mI (311708) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  1.8 dP= -1.3 dY= -1.8 | THR=390[0m
+[0;32mI (311908) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.3 dP=  0.1 dY= -1.9 | THR=390[0m
+[0;32mI (312108) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.2 dP=  0.1 dY= -1.7 | THR=390[0m
+[0;32mI (312308) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.3 dP=  0.2 dY= -1.9 | THR=390[0m
+[0;32mI (312508) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.6 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (312708) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.5 dP=  0.1 dY= -2.1 | THR=390[0m
+[0;32mI (312908) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.4 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (313108) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.7 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (313308) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.1 dP=  0.5 dY= -1.9 | THR=390[0m
+[0;32mI (313508) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.2 dP=  0.6 dY= -1.9 | THR=390[0m
+[0;32mI (313708) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.4 dP= -0.1 dY= -1.9 | THR=390[0m
+[0;32mI (313908) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  1.5 dP= -1.4 dY= -1.8 | THR=390[0m
+[0;32mI (314108) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  1.3 dP= -0.8 dY= -1.8 | THR=390[0m
+[0;32mI (314308) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.0 dP=  0.4 dY= -1.8 | THR=390[0m
+[0;32mI (314509) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.1 dP=  0.4 dY= -2.0 | THR=390[0m
+[0;32mI (314709) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.7 dP= -0.4 dY= -1.8 | THR=390[0m
+[0;32mI (314909) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  1.6 dP= -1.2 dY= -1.8 | THR=390[0m
+[0;32mI (315109) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.9 dP= -0.6 dY= -1.9 | THR=390[0m
+[0;32mI (315309) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.0 dP=  0.7 dY= -1.9 | THR=390[0m
+[0;32mI (315509) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  1.0 dP= -0.6 dY= -2.2 | THR=390[0m
+[0;32mI (315709) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  1.3 dP= -1.2 dY= -1.7 | THR=390[0m
+[0;32mI (315909) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.9 dP= -0.7 dY= -1.9 | THR=390[0m
+[0;32mI (316109) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.3 dP=  0.0 dY= -2.0 | THR=390[0m
+[0;32mI (316309) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.1 dP=  0.2 dY= -1.9 | THR=390[0m
+[0;32mI (316509) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.2 dP=  0.7 dY= -2.0 | THR=390[0m
+[0;32mI (316709) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.4 dP=  1.1 dY= -2.0 | THR=390[0m
+[0;32mI (316909) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.2 dP=  0.2 dY= -1.9 | THR=390[0m
+[0;32mI (317109) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.6 dP= -0.4 dY= -2.0 | THR=390[0m
+[0;32mI (317309) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.6 dP=  0.8 dY= -1.9 | THR=390[0m
+[0;32mI (317509) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.6 dP=  1.3 dY= -1.9 | THR=390[0m
+[0;32mI (317709) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.9 dP= -0.7 dY= -1.9 | THR=390[0m
+[0;32mI (317909) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.9 dP= -0.7 dY= -1.9 | THR=390[0m
+[0;32mI (318109) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.1 dP=  0.4 dY= -1.9 | THR=390[0m
+[0;32mI (318309) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.1 dP=  0.5 dY= -1.8 | THR=390[0m
+[0;32mI (318509) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.3 dP=  0.1 dY= -1.8 | THR=390[0m
+[0;32mI (318709) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.8 dP= -0.4 dY= -1.9 | THR=390[0m
+[0;32mI (318910) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  1.1 dP= -0.6 dY= -1.9 | THR=390[0m
+[0;32mI (319110) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.4 dP=  0.0 dY= -1.9 | THR=390[0m
+[0;32mI (319310) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.1 dP=  0.1 dY= -1.9 | THR=390[0m
+[0;32mI (319510) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.9 dP= -0.5 dY= -1.9 | THR=390[0m
+[0;32mI (319710) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  1.8 dP= -1.4 dY= -1.9 | THR=390[0m
+[0;32mI (319910) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  1.3 dP= -0.9 dY= -2.0 | THR=390[0m
+[0;32mI (320110) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.4 dP= -0.1 dY= -1.9 | THR=390[0m
+[0;32mI (320310) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  0.7 dP= -0.4 dY= -1.9 | THR=390[0m
+[0;32mI (320510) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.9 dP= -0.5 dY= -1.9 | THR=390[0m
+[0;32mI (320710) MAIN: STATE=ESTOP   | R= -2.4 P=-57.6 | dR=  7.7 dP= -8.7 dY= -1.4 | THR=390[0m
+[0;32mI (320910) MAIN: STATE=ESTOP   | R= -2.7 P=-57.4 | dR= -1.3 dP=  1.5 dY= -1.8 | THR=390[0m
+[0;32mI (321110) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -6.2 dP=  7.2 dY= -2.4 | THR=390[0m
+[0;32mI (321310) MAIN: STATE=ESTOP   | R= -2.5 P=-57.6 | dR=  4.9 dP= -5.0 dY= -1.6 | THR=390[0m
+[0;32mI (321510) MAIN: STATE=ESTOP   | R= -2.6 P=-57.4 | dR=  0.6 dP= -0.0 dY= -2.0 | THR=390[0m
+[0;32mI (321710) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -2.9 dP=  3.7 dY= -2.2 | THR=390[0m
+[0;32mI (321910) MAIN: STATE=ESTOP   | R= -2.5 P=-57.6 | dR=  2.3 dP= -2.2 dY= -1.6 | THR=390[0m
+[0;32mI (322110) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  2.3 dP= -2.0 dY= -1.7 | THR=390[0m
+[0;32mI (322310) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.5 dP=  0.9 dY= -2.0 | THR=390[0m
+[0;32mI (322510) MAIN: STATE=ESTOP   | R= -2.5 P=-57.6 | dR= -0.3 dP=  0.8 dY= -2.0 | THR=390[0m
+[0;32mI (322710) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.3 dP=  0.1 dY= -1.9 | THR=390[0m
+[0;32mI (322910) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.9 dP= -0.5 dY= -1.7 | THR=390[0m
+[0;32mI (323110) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  1.3 dP= -1.5 dY= -2.6 | THR=390[0m
+[0;32mI (323310) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.5 dP=  0.7 dY= -1.9 | THR=390[0m
+[0;32mI (323510) MAIN: STATE=ESTOP   | R= -2.5 P=-57.6 | dR=  0.6 dP= -0.0 dY= -1.8 | THR=390[0m
+[0;32mI (323710) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  2.0 dP= -1.7 dY= -1.8 | THR=390[0m
+[0;32mI (323910) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  1.7 dP= -1.5 dY= -1.7 | THR=390[0m
+[0;32mI (324110) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  0.0 dP=  0.4 dY= -2.0 | THR=390[0m
+[0;32mI (324310) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -1.1 dP=  1.7 dY= -2.0 | THR=390[0m
+[0;32mI (324510) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -0.7 dP=  1.1 dY= -2.0 | THR=390[0m
+[0;32mI (324710) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.4 dP= -0.1 dY= -1.8 | THR=390[0m
+[0;32mI (324910) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.5 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (325110) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  1.3 dP= -0.9 dY= -1.8 | THR=390[0m
+[0;32mI (325310) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR= -1.4 dP=  2.0 dY= -2.0 | THR=390[0m
+[0;32mI (325510) MAIN: STATE=ESTOP   | R= -2.5 P=-57.5 | dR=  0.0 dP=  0.4 dY= -1.9 | THR=390[0m
+[0;32mI (325710) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  3.9 dP= -3.6 dY= -1.6 | THR=390[0m
+[0;32mI (325910) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  1.6 dP= -1.5 dY= -1.9 | THR=390[0m
+[0;32mI (326110) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  0.8 dP= -0.5 dY= -2.0 | THR=390[0m
+[0;32mI (326310) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  0.7 dP= -0.4 dY= -1.9 | THR=390[0m
+[0;32mI (326510) MAIN: STATE=ESTOP   | R= -2.6 P=-57.5 | dR=  0.8 dP= -0.2 dY= -1.9 | THR=390[0m
+[0;32mI (326710) MAIN: STATE=ESTOP   | R= -2.5 P=-57.4 | dR= -3.2 dP= -0.5 dY=  4.7 | THR=390[0m

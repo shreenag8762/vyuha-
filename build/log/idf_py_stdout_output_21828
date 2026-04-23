@@ -1,0 +1,295 @@
+Command: /home/shreenag-ms/.espressif/python_env/idf6.1_py3.10_env/bin/python /home/shreenag-ms/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/shreenag-ms/esp/vyuha_drone/build/vyuha_drone.elf /home/shreenag-ms/esp/vyuha_drone/build/bootloader/bootloader.elf -m '/home/shreenag-ms/.espressif/python_env/idf6.1_py3.10_env/bin/python' '/home/shreenag-ms/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+[0;32mI (1496) IMU: Gyro bias — roll=-18.080 pitch=32.108 yaw=-59.520[0m
+[0;32mI (1496) IMU: Angle cal — warming up (3s), keep drone flat...[0m
+[0;32mI (4497) IMU: Angle cal — sampling (1s)...[0m
+[0;32mI (5497) IMU: Angle offsets set — roll=-67.59 pitch=-8.77[0m
+[0;32mI (5497) IMU: After offset: R=0.0 P=0.0 — ready to fly[0m
+[0;32mI (5497) MOTORS: Motors init OK — 25kHz 10-bit on GPIO 6 5 3 4[0m
+[0;32mI (5502) FSM: FSM init — IDLE[0m
+[0;32mI (5522) pp: pp rom version: e7ae62f[0m
+[0;32mI (5522) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5524) wifi:wifi driver task: 3fced4ec, prio:23, stack:6656, core=0[0m
+[0;32mI (5533) wifi:wifi firmware version: 0f5722b[0m
+[0;32mI (5534) wifi:wifi certification version: v7.0[0m
+[0;32mI (5534) wifi:config NVS flash: enabled[0m
+[0;32mI (5536) wifi:config nano formatting: disabled[0m
+[0;32mI (5541) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5546) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5550) wifi:Init management short buffer num: 32[0m
+[0;32mI (5554) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5558) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5563) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5567) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5570) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5575) wifi_init: rx ba win: 6[0m
+[0;32mI (5577) wifi_init: accept mbox: 6[0m
+[0;32mI (5581) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5584) wifi_init: udp mbox: 6[0m
+[0;32mI (5587) wifi_init: tcp mbox: 6[0m
+[0;32mI (5589) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5593) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5596) wifi_init: tcp mss: 1440[0m
+[0;32mI (5599) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5603) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5612) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (5650) wifi:mode : softAP (30:ed:a0:ac:71:d1)[0m
+[0;32mI (5654) wifi:Total power save buffer number: 16[0m
+[0;32mI (5655) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (5655) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (5658) WEB: WiFi AP: vyuha-test / vyuha1234 → 192.168.4.1[0m
+[0;32mI (5658) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (5673) WEB: HTTP server ready → http://192.168.4.1[0m
+[0;32mI (5675) MAIN: All modules OK — starting tasks[0m
+[0;32mI (5680) main_task: Returned from app_main()[0m
+[0;32mI (5681) MAIN: IDLE    | R=  2.5 P=  4.3 | dR= 18.0 dP=-32.3 dY= 59.4 | THR=0[0m
+[0;32mI (5890) MAIN: IDLE    | R=  8.8 P= 12.1 | dR= 18.0 dP=-32.1 dY= 59.4 | THR=0[0m
+[0;32mI (6090) MAIN: IDLE    | R= 16.2 P= 18.0 | dR= 18.2 dP=-32.3 dY= 59.5 | THR=0[0m
+[0;32mI (6290) MAIN: IDLE    | R= 24.6 P= 22.0 | dR= 17.8 dP=-32.1 dY= 59.5 | THR=0[0m
+[0;32mI (6490) MAIN: IDLE    | R= 33.5 P= 23.9 | dR= 17.9 dP=-32.3 dY= 59.3 | THR=0[0m
+[0;32mI (6690) MAIN: IDLE    | R= 42.2 P= 23.6 | dR= 18.2 dP=-32.1 dY= 59.4 | THR=0[0m
+[0;32mI (6890) MAIN: IDLE    | R= 50.2 P= 21.3 | dR= 18.0 dP=-32.2 dY= 59.5 | THR=0[0m
+[0;32mI (7090) MAIN: IDLE    | R= 57.1 P= 17.4 | dR= 18.0 dP=-32.3 dY= 59.4 | THR=0[0m
+[0;32mI (7290) MAIN: IDLE    | R= 62.5 P= 12.3 | dR= 18.0 dP=-32.3 dY= 59.3 | THR=0[0m
+[0;32mI (7490) MAIN: IDLE    | R= 66.4 P=  6.5 | dR= 18.0 dP=-32.2 dY= 59.5 | THR=0[0m
+[0;32mI (7690) MAIN: IDLE    | R= 69.0 P=  0.3 | dR= 18.1 dP=-32.2 dY= 59.4 | THR=0[0m
+[0;32mI (7890) MAIN: IDLE    | R= 70.1 P= -6.0 | dR= 18.1 dP=-32.2 dY= 59.5 | THR=0[0m
+[0;32mI (8090) MAIN: IDLE    | R= 69.9 P=-12.0 | dR= 18.1 dP=-32.3 dY= 59.4 | THR=0[0m
+[0;32mI (8290) MAIN: IDLE    | R= 68.3 P=-17.7 | dR= 18.1 dP=-32.2 dY= 59.4 | THR=0[0m
+[0;32mI (8490) MAIN: IDLE    | R= 65.4 P=-22.6 | dR= 18.1 dP=-32.1 dY= 59.4 | THR=0[0m
+[0;32mI (8690) MAIN: IDLE    | R= 61.2 P=-26.5 | dR= 17.9 dP=-32.4 dY= 59.6 | THR=0[0m
+[0;32mI (8890) MAIN: IDLE    | R= 55.3 P=-29.2 | dR= 17.9 dP=-32.4 dY= 67.6 | THR=0[0m
+[0;32mI (9090) MAIN: IDLE    | R= 48.9 P=-30.3 | dR= 18.2 dP=-32.1 dY= 59.5 | THR=0[0m
+[0;32mI (9290) MAIN: IDLE    | R= 43.0 P=-30.2 | dR= 18.0 dP=-32.0 dY= 59.3 | THR=0[0m
+[0;32mI (9490) MAIN: IDLE    | R= 37.6 P=-28.9 | dR= 18.4 dP=-31.9 dY= 58.8 | THR=0[0m
+[0;32mI (9690) MAIN: IDLE    | R= 33.2 P=-26.5 | dR= 18.1 dP=-32.3 dY= 59.4 | THR=0[0m
+[0;32mI (9890) MAIN: IDLE    | R= 30.0 P=-23.5 | dR= 18.1 dP=-31.9 dY= 59.4 | THR=0[0m
+[0;32mI (10090) MAIN: IDLE    | R= 27.8 P=-20.1 | dR= 17.8 dP=-31.9 dY= 55.5 | THR=0[0m
+[0;32mI (10290) MAIN: IDLE    | R= 27.3 P=-17.2 | dR= 18.2 dP=-32.0 dY= 60.9 | THR=0[0m
+[0;32mI (10490) MAIN: IDLE    | R= 27.1 P=-13.4 | dR= 17.9 dP=-31.2 dY= 59.2 | THR=0[0m
+[0;32mI (10690) MAIN: IDLE    | R= 27.8 P=-10.0 | dR= 17.7 dP=-32.6 dY= 58.7 | THR=0[0m
+[0;32mI (10890) MAIN: IDLE    | R= 29.2 P= -6.9 | dR= 18.4 dP=-31.8 dY= 59.5 | THR=0[0m
+[0;32mI (11090) MAIN: IDLE    | R= 31.2 P= -4.2 | dR= 17.9 dP=-32.4 dY= 59.3 | THR=0[0m
+[0;32mI (11290) MAIN: IDLE    | R= 33.4 P= -2.4 | dR= 16.5 dP=-34.3 dY= 60.0 | THR=0[0m
+[0;32mI (1496) IMU: Gyro bias — roll=0.651 pitch=-1.049 yaw=-1.816[0m
+[0;32mI (1496) IMU: Angle cal — warming up (3s), keep drone flat...[0m
+[0;32mI (4497) IMU: Angle cal — sampling (1s)...[0m
+[0;32mI (5497) IMU: Angle offsets set — roll=-0.93 pitch=2.36[0m
+[0;32mI (5497) IMU: After offset: R=0.0 P=0.0 — ready to fly[0m
+[0;32mI (5497) MOTORS: Motors init OK — 25kHz 10-bit on GPIO 6 5 3 4[0m
+[0;32mI (5502) FSM: FSM init — IDLE[0m
+[0;32mI (5522) pp: pp rom version: e7ae62f[0m
+[0;32mI (5522) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (5524) wifi:wifi driver task: 3fced4ec, prio:23, stack:6656, core=0[0m
+[0;32mI (5533) wifi:wifi firmware version: 0f5722b[0m
+[0;32mI (5533) wifi:wifi certification version: v7.0[0m
+[0;32mI (5534) wifi:config NVS flash: enabled[0m
+[0;32mI (5536) wifi:config nano formatting: disabled[0m
+[0;32mI (5541) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (5546) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (5550) wifi:Init management short buffer num: 32[0m
+[0;32mI (5554) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (5558) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (5562) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (5567) wifi:Init static rx buffer num: 10[0m
+[0;32mI (5570) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (5575) wifi_init: rx ba win: 6[0m
+[0;32mI (5577) wifi_init: accept mbox: 6[0m
+[0;32mI (5580) wifi_init: tcpip mbox: 32[0m
+[0;32mI (5584) wifi_init: udp mbox: 6[0m
+[0;32mI (5586) wifi_init: tcp mbox: 6[0m
+[0;32mI (5589) wifi_init: tcp tx win: 5760[0m
+[0;32mI (5593) wifi_init: tcp rx win: 5760[0m
+[0;32mI (5596) wifi_init: tcp mss: 1440[0m
+[0;32mI (5599) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (5603) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (5612) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (5650) wifi:mode : softAP (30:ed:a0:ac:71:d1)[0m
+[0;32mI (5654) wifi:Total power save buffer number: 16[0m
+[0;32mI (5655) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (5655) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (5658) WEB: WiFi AP: vyuha-test / vyuha1234 → 192.168.4.1[0m
+[0;32mI (5658) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (5673) WEB: HTTP server ready → http://192.168.4.1[0m
+[0;32mI (5675) MAIN: All modules OK — starting tasks[0m
+[0;32mI (5680) main_task: Returned from app_main()[0m
+[0;32mI (5681) MAIN: IDLE    | R= -0.0 P=  0.1 | dR= -0.6 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (5890) MAIN: IDLE    | R= -0.0 P=  0.2 | dR= -0.8 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (6090) MAIN: IDLE    | R= -0.1 P=  0.2 | dR= -0.7 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (6290) MAIN: IDLE    | R= -0.1 P=  0.3 | dR= -0.7 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (6490) MAIN: IDLE    | R= -0.1 P=  0.4 | dR= -0.7 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (6690) MAIN: IDLE    | R= -0.2 P=  0.5 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (6890) MAIN: IDLE    | R= -0.2 P=  0.6 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (7090) MAIN: IDLE    | R= -0.2 P=  0.7 | dR= -0.6 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (7290) MAIN: IDLE    | R= -0.2 P=  0.7 | dR= -0.7 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (7490) MAIN: IDLE    | R= -0.2 P=  0.8 | dR= -0.6 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (7690) MAIN: IDLE    | R= -0.3 P=  0.9 | dR= -0.6 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (7890) MAIN: IDLE    | R= -0.3 P=  0.9 | dR= -0.7 dP=  1.0 dY=  1.5 | THR=0[0m
+[0;32mI (8090) MAIN: IDLE    | R= -0.3 P=  1.0 | dR= -0.6 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (8290) MAIN: IDLE    | R= -0.3 P=  1.0 | dR= -0.6 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (8490) MAIN: IDLE    | R= -0.3 P=  1.1 | dR= -0.7 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (8690) MAIN: IDLE    | R= -0.3 P=  1.1 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (8890) MAIN: IDLE    | R= -0.3 P=  1.2 | dR= -0.8 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (9090) MAIN: IDLE    | R= -0.3 P=  1.2 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (9290) MAIN: IDLE    | R= -0.4 P=  1.3 | dR= -0.8 dP=  0.9 dY=  1.9 | THR=0[0m
+[0;32mI (9490) MAIN: IDLE    | R= -0.4 P=  1.3 | dR= -0.6 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (9690) MAIN: IDLE    | R= -0.4 P=  1.3 | dR= -0.6 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (9890) MAIN: IDLE    | R= -0.4 P=  1.4 | dR= -0.7 dP=  0.9 dY=  1.5 | THR=0[0m
+[0;32mI (10090) MAIN: IDLE    | R= -0.4 P=  1.4 | dR= -0.6 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (10290) MAIN: IDLE    | R= -0.4 P=  1.5 | dR= -0.7 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (10490) MAIN: IDLE    | R= -0.4 P=  1.5 | dR= -0.6 dP=  1.2 dY=  1.7 | THR=0[0m
+[0;32mI (10690) MAIN: IDLE    | R= -0.4 P=  1.5 | dR= -0.6 dP=  1.0 dY=  1.5 | THR=0[0m
+[0;32mI (10891) MAIN: IDLE    | R= -0.4 P=  1.6 | dR= -0.6 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (11091) MAIN: IDLE    | R= -0.4 P=  1.6 | dR= -0.8 dP=  1.1 dY=  1.7 | THR=0[0m
+[0;32mI (11291) MAIN: IDLE    | R= -0.4 P=  1.6 | dR= -0.8 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (11492) MAIN: IDLE    | R= -0.4 P=  1.6 | dR= -0.7 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (11692) MAIN: IDLE    | R= -0.4 P=  1.7 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (11892) MAIN: IDLE    | R= -0.4 P=  1.7 | dR= -0.7 dP=  1.0 dY=  1.5 | THR=0[0m
+[0;32mI (12092) MAIN: IDLE    | R= -0.4 P=  1.7 | dR= -0.8 dP=  0.9 dY=  1.5 | THR=0[0m
+[0;32mI (12292) MAIN: IDLE    | R= -0.4 P=  1.7 | dR= -0.7 dP=  1.2 dY=  1.7 | THR=0[0m
+[0;32mI (12492) MAIN: IDLE    | R= -0.4 P=  1.7 | dR= -0.6 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (12692) MAIN: IDLE    | R= -0.4 P=  1.8 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (12892) MAIN: IDLE    | R= -0.4 P=  1.8 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (13092) MAIN: IDLE    | R= -0.4 P=  1.8 | dR= -0.8 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (13292) MAIN: IDLE    | R= -0.4 P=  1.8 | dR= -0.8 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (13492) MAIN: IDLE    | R= -0.4 P=  1.8 | dR= -0.7 dP=  1.1 dY=  1.5 | THR=0[0m
+[0;32mI (13692) MAIN: IDLE    | R= -0.4 P=  1.8 | dR= -0.7 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (13892) MAIN: IDLE    | R= -0.4 P=  1.9 | dR= -0.8 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (14092) MAIN: IDLE    | R= -0.4 P=  1.9 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (14292) MAIN: IDLE    | R= -0.4 P=  1.9 | dR= -0.7 dP=  0.9 dY=  1.8 | THR=0[0m
+[0;32mI (14492) MAIN: IDLE    | R= -0.5 P=  1.9 | dR= -0.7 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (14692) MAIN: IDLE    | R= -0.5 P=  1.9 | dR= -0.6 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (14892) MAIN: IDLE    | R= -0.5 P=  1.9 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (15092) MAIN: IDLE    | R= -0.5 P=  1.9 | dR= -0.7 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (15292) MAIN: IDLE    | R= -0.5 P=  1.9 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (15492) MAIN: IDLE    | R= -0.5 P=  1.9 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (15692) MAIN: IDLE    | R= -0.5 P=  1.9 | dR= -0.8 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (15892) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.7 dP=  1.1 dY=  1.7 | THR=0[0m
+[0;32mI (16092) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.6 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (16292) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.8 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (16492) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.8 dP=  1.1 dY=  1.7 | THR=0[0m
+[0;32mI (16692) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (16892) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.9 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (17092) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.8 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (17292) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (17492) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.6 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (17692) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.6 dP=  1.0 dY=  1.5 | THR=0[0m
+[0;32mI (17892) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.8 dP=  0.8 dY=  1.7 | THR=0[0m
+[0;32mI (18092) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.7 dP=  1.1 dY=  1.7 | THR=0[0m
+[0;32mI (18292) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (18492) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.7 dP=  1.1 dY=  1.7 | THR=0[0m
+[0;32mI (18692) MAIN: IDLE    | R= -0.5 P=  2.0 | dR= -0.8 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (18892) MAIN: IDLE    | R= -0.6 P=  1.9 | dR= -1.4 dP=  0.3 dY=  1.9 | THR=0[0m
+[0;32mI (19092) MAIN: IDLE    | R= -0.7 P=  1.8 | dR= -0.8 dP=  0.8 dY=  1.8 | THR=0[0m
+[0;32mI (19292) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (19492) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.1 dY=  1.7 | THR=0[0m
+[0;32mI (19692) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (19892) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (20092) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (20292) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (20492) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (20692) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.5 dP=  0.8 dY=  1.6 | THR=0[0m
+[0;32mI (20892) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (21092) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (21292) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (21492) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (21692) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (21892) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (22092) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (22292) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.5 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (22492) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  1.1 dY=  1.8 | THR=0[0m
+[0;32mI (22692) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.6 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (22892) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (23092) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  1.0 dY=  1.5 | THR=0[0m
+[0;32mI (23292) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (23492) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (23692) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (23892) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (24092) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (24293) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (24493) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.5 | THR=0[0m
+[0;32mI (24693) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.3 dY=  1.5 | THR=0[0m
+[0;32mI (24893) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (25093) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (25293) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.2 dY=  1.6 | THR=0[0m
+[0;32mI (25493) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.5 | THR=0[0m
+[0;32mI (25693) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.5 | THR=0[0m
+[0;32mI (25893) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  0.8 dY=  1.6 | THR=0[0m
+[0;32mI (26093) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (26293) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (26493) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (26693) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  0.8 dY=  1.5 | THR=0[0m
+[0;32mI (26893) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (27093) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (27293) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (27493) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (27693) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.5 | THR=0[0m
+[0;32mI (27893) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.6 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (28093) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.8 dP=  1.1 dY=  1.5 | THR=0[0m
+[0;32mI (28293) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  0.8 dY=  1.6 | THR=0[0m
+[0;32mI (28493) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (28693) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (28893) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (29078) wifi:new:<1,1>, old:<1,1>, ap:<1,1>, sta:<255,255>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (29079) wifi:station: 5c:80:b6:ee:0c:ff join, AID=1, bgn, 40U[0m
+[0;32mI (29093) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.8 dP=  1.2 dY=  1.7 | THR=0[0m
+[0;32mI (29128) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.4.2[0m
+[0;32mI (29293) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  1.0 dY=  1.5 | THR=0[0m
+[0;32mI (29370) wifi:<ba-add>idx:2 (ifx:1, 5c:80:b6:ee:0c:ff), tid:0, ssn:15, winSize:64[0m
+[0;32mI (29493) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (29697) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (29897) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (30097) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (30297) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (30497) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (30697) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (30897) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (31100) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.2 dY=  1.5 | THR=0[0m
+[0;32mI (31300) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (31500) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (31700) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (31900) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (32100) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (32300) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  0.8 dY=  1.6 | THR=0[0m
+[0;32mI (32500) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (32700) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (32900) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (33100) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.6 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (33300) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (33500) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.1 dY=  1.7 | THR=0[0m
+[0;32mI (33701) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (33901) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.6 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (34103) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (34303) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (34503) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (34703) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.8 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (34903) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.5 | THR=0[0m
+[0;32mI (35103) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (35303) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  1.1 dY=  1.7 | THR=0[0m
+[0;32mI (35503) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (35703) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  1.1 dY=  1.5 | THR=0[0m
+[0;32mI (35903) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.6 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (36103) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.8 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (36303) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (36503) MAIN: IDLE    | R= -0.4 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (36703) MAIN: IDLE    | R= -0.4 P=  2.2 | dR= -0.7 dP=  1.0 dY=  1.7 | THR=0[0m
+[0;32mI (36903) MAIN: IDLE    | R= -0.4 P=  2.2 | dR= -0.7 dP=  1.0 dY=  1.5 | THR=0[0m
+[0;32mI (37103) MAIN: IDLE    | R= -0.4 P=  2.2 | dR= -0.6 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (37303) MAIN: IDLE    | R= -0.4 P=  2.2 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (37503) MAIN: IDLE    | R= -0.4 P=  2.2 | dR= -0.7 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (37703) MAIN: IDLE    | R= -0.4 P=  2.2 | dR= -0.6 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (37903) MAIN: IDLE    | R= -0.4 P=  2.2 | dR= -0.6 dP=  0.8 dY=  1.6 | THR=0[0m
+[0;32mI (38103) MAIN: IDLE    | R= -0.4 P=  2.2 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (38303) MAIN: IDLE    | R= -0.5 P=  2.2 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (38503) MAIN: IDLE    | R= -0.5 P=  2.2 | dR= -0.6 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (38703) MAIN: IDLE    | R= -0.4 P=  2.2 | dR= -0.8 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (38903) MAIN: IDLE    | R= -0.4 P=  2.2 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (39106) MAIN: IDLE    | R= -0.5 P=  2.2 | dR= -0.7 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (39306) MAIN: IDLE    | R= -0.5 P=  2.2 | dR= -0.6 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (39506) MAIN: IDLE    | R= -0.5 P=  2.2 | dR= -0.7 dP=  1.1 dY=  1.6 | THR=0[0m
+[0;32mI (39706) MAIN: IDLE    | R= -0.5 P=  2.2 | dR= -0.8 dP=  1.1 dY=  1.7 | THR=0[0m
+[0;32mI (39906) MAIN: IDLE    | R= -0.5 P=  2.2 | dR= -0.6 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (40110) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.8 dP=  0.8 dY=  1.6 | THR=0[0m
+[0;32mI (40310) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.5 dP=  0.9 dY=  1.6 | THR=0[0m
+[0;32mI (40510) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  0.9 dY=  1.7 | THR=0[0m
+[0;32mI (40710) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7 dP=  1.0 dY=  1.6 | THR=0[0m
+[0;32mI (40910) MAIN: IDLE    | R= -0.5 P=  2.1 | dR= -0.7
